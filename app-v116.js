@@ -24,9 +24,9 @@
   const spreadPrices={3:390,5:590,9:890,25:1490,36:1990};
   document.querySelectorAll('[data-spread]').forEach(el=>el.addEventListener('click',()=>{
     const n=+el.dataset.spread; const form=document.getElementById('kagamiOrder');
-    if(!form)return; document.getElementById('spreadCount').value=n; document.getElementById('orderTitle').textContent=`${n}枚・${spreadNames[n]}`;document.getElementById('orderPrice').textContent=`¥${spreadPrices[n].toLocaleString('ja-JP')}`;form.hidden=false;form.scrollIntoView({behavior:'smooth',block:'center'});
+    if(!form)return; document.getElementById('spreadCount').value=n; document.getElementById('orderTitle').textContent=`${n}枚・${spreadNames[n]}`;document.getElementById('orderPrice').textContent=`¥${spreadPrices[n].toLocaleString('ja-JP')}`;form.hidden=false;document.getElementById('theme').focus({preventScroll:true});form.scrollIntoView({behavior:'smooth',block:'center'});
   }));
-  document.getElementById('kagamiBuy')?.addEventListener('click',e=>{
+  document.getElementById('kagamiOrder')?.addEventListener('submit',e=>{
     e.preventDefault(); const n=+document.getElementById('spreadCount').value;const theme=document.getElementById('theme')?.value||'総合';
     const u=new URL('./purchase.html',location.href);u.searchParams.set('product',`kagami-${n}`);u.searchParams.set('theme',theme);location.href=u.href;
   });
@@ -145,7 +145,6 @@
     if(isTrial){
       document.querySelector('.page-hero h1').textContent='初回1枚引きのお申し込み';
       document.querySelector('.page-hero p').textContent='診断を終えた方は、初回の1枚引きを無料でお申し込みいただけます。';
-      document.querySelector('footer').textContent='ふぉんの読み解きはLINEのトークに届きます。';
       checkout.href='https://lin.ee/zbhL5An';
       checkout.textContent='LINEで初回1枚引きを申し込む';
       notice.textContent='エニア1944を友だち追加し、トークで「初回1枚引き」と送ってください。結果は同じトークにお返しします。';
@@ -168,7 +167,7 @@
       };
       checkout.href='https://lin.ee/zbhL5An';
       checkout.textContent='LINEで申し込む';
-      notice.textContent='申込文をコピーし、エニア1944を友だち追加してトークに送ってください。お支払い方法と鑑定結果は、同じトークでご案内します。このページから請求はされません。';
+      notice.textContent='申込文をコピーして、エニア1944のLINEトークに送ってください。お支払い方法と鑑定結果は同じトークでご案内します。';
       return;
     }
     checkout.textContent='受付準備中';
