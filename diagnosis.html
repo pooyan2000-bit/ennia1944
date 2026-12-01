@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ja"><head><!-- ENNIA BUILD V11.6 --><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><title>地下庭園を歩く｜エニア1944</title>
+<style>
+:root{--ink:#fff9ff;--muted:#d5c9dd;--pink:#f2b8df;--mint:#aee9d9;--lav:#c7b8ff;--gold:#f0d69d}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;color:var(--ink);background:radial-gradient(circle at 50% 4%,#3b2457 0,#1b1230 28%,#0f0b1c 66%,#09111a 100%);min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 36%,rgba(126,231,209,.12),transparent 22%),radial-gradient(circle at 87% 24%,rgba(242,170,222,.12),transparent 20%);z-index:-1}.top{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px 15px;background:rgba(10,7,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}.top a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.14);padding:8px 12px;border-radius:999px;font-size:12px}.brand{font-size:12px;letter-spacing:.22em;color:#eadff0}.wrap{width:min(760px,calc(100% - 22px));margin:auto;padding:20px 0 80px}.hero{text-align:center;padding:10px 8px 20px}.hero .cat{font-size:30px}.hero h1{font-size:clamp(30px,8vw,48px);font-weight:500;margin:7px 0 8px}.hero p{color:var(--muted);font-size:13px;line-height:1.9;margin:6px auto;max-width:620px}.legend{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.legend div{padding:10px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);font-size:11px;line-height:1.7}.legend b{display:block;color:var(--gold);font-size:12px;margin-bottom:3px}.progressbox{position:sticky;top:58px;z-index:30;background:rgba(16,11,29,.86);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:10px 12px;margin-bottom:14px}.progline{height:5px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden}.prog{height:100%;width:3.33%;background:linear-gradient(90deg,var(--mint),var(--lav),var(--pink));transition:.25s}.stagebar{display:flex;justify-content:space-between;gap:4px;margin-top:8px;font-size:9px;color:#bfb1c9}.qcard{display:none;border:1px solid rgba(255,255,255,.14);background:linear-gradient(180deg,rgba(50,36,74,.86),rgba(24,20,43,.9));border-radius:28px;padding:20px 18px 18px;box-shadow:0 26px 80px rgba(0,0,0,.35)}.qcard.active{display:block}.nojs .qcard{display:block;margin:0 0 18px}.scene{background:linear-gradient(135deg,rgba(173,119,197,.15),rgba(95,167,155,.11));border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:14px;margin-bottom:16px}.scene small{color:var(--gold);letter-spacing:.08em}.scene p{font-size:12px;line-height:1.9;color:#e5d9e9;margin:7px 0}.scene em{display:block;font-style:normal;font-size:11px;color:#d8c5d8}.qmeta{display:flex;align-items:baseline;gap:5px;color:#cdbfd6}.qmeta b{font-size:25px;font-weight:400;color:#fff}.qcard h2{font-weight:500;font-size:clamp(21px,5.5vw,28px);line-height:1.7;margin:10px 0 6px}.hint{font-size:11px;color:#cbbfd2;margin:0 0 17px}.choices{display:grid;gap:10px}.choice{display:block;cursor:pointer}.choice input{position:absolute;opacity:0;pointer-events:none}.choice span{display:block;padding:15px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);border-radius:16px;font-size:13px;line-height:1.75;transition:.18s}.choice input:checked+span{border-color:rgba(242,190,224,.65);background:linear-gradient(135deg,rgba(229,146,205,.2),rgba(142,118,199,.2));box-shadow:0 0 0 2px rgba(242,184,221,.08),0 0 24px rgba(209,155,233,.12)}.nav{display:flex;justify-content:space-between;gap:9px;margin-top:18px}.nav button{border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;color:white;background:rgba(255,255,255,.05);font:inherit;font-size:11px}.nav .next{margin-left:auto;background:linear-gradient(135deg,#ae6fa7,#6d58a1)}.result{display:none}.result.show{display:block}.share{text-align:center;border-radius:30px;padding:28px 18px;background:radial-gradient(circle at 50% 15%,rgba(202,183,255,.25),transparent 32%),linear-gradient(180deg,#35234f,#1b1730 65%,#101520);border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 90px rgba(0,0,0,.4)}.share .eyebrow{letter-spacing:.18em;font-size:10px;color:#d9cce2}.share .gemicon{font-size:52px;margin-top:10px}.share h2{font-size:38px;font-weight:500;margin:2px 0}.share .glow{color:#f0c7e3}.share .quote{font-size:17px;line-height:1.9;margin:18px auto;max-width:520px}.matrix{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;margin-top:20px}.matrix div{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);padding:12px;border-radius:15px}.matrix small{display:block;color:#c9bad1;font-size:9px;margin-bottom:4px}.matrix b{display:block;font-size:11px;line-height:1.7}.screenhint{text-align:center;font-size:11px;color:#cdbfd5;margin:12px 0 24px}.results{display:grid;gap:12px}.rsec{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045);border-radius:20px;padding:18px}.rsec h3{font-weight:500;font-size:18px;margin:0 0 8px}.rsec p{font-size:12px;line-height:1.95;color:#e5dbe8;margin:0}.reflection{border-left:2px solid var(--mint);padding-left:13px;margin-top:10px;color:#efe7f1}.paid{margin-top:22px;border:1px solid rgba(241,199,229,.25);background:linear-gradient(135deg,rgba(168,97,151,.18),rgba(88,71,150,.17));border-radius:24px;padding:20px}.paid h3{font-size:21px;font-weight:500}.paid p{font-size:12px;line-height:1.9;color:#e9ddea}.preview{padding:13px;border-radius:16px;background:rgba(255,255,255,.05);margin:12px 0}.paid a{display:block;text-align:center;text-decoration:none;color:white;border-radius:14px;padding:14px;background:linear-gradient(135deg,#c47eb4,#7258a4)}.price{text-align:center;font-size:11px;color:#d5c6d9;margin-top:8px}
+.long-result{display:grid;gap:14px;margin-top:14px}.chapter{border:1px solid rgba(255,255,255,.11);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.035));border-radius:22px;padding:20px}.chapter .kicker{font-size:10px;letter-spacing:.14em;color:var(--gold);margin-bottom:7px}.chapter h3{font-weight:500;font-size:20px;line-height:1.55;margin:0 0 11px}.chapter p{font-size:13px;line-height:2;color:#eadfeb;margin:0 0 11px}.chapter p:last-child{margin-bottom:0}.chapter .lead{font-size:15px;color:#fff9ff}.chapter strong{color:#fff}.summary-card{border:1px solid rgba(242,184,221,.22);background:linear-gradient(135deg,rgba(182,111,171,.14),rgba(87,128,145,.11));border-radius:24px;padding:21px;margin-top:15px}.summary-card h3{font-size:21px;font-weight:500;margin:0 0 10px}.summary-card p{font-size:13px;line-height:2;color:#eadfeb}.pathways{display:grid;gap:12px;margin-top:18px}.path-card{border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.045);border-radius:22px;padding:18px}.path-card .tag{font-size:10px;color:var(--gold);letter-spacing:.1em}.path-card h3{font-size:19px;font-weight:500;margin:6px 0 9px}.path-card p,.path-card li{font-size:12px;line-height:1.9;color:#e4d9e8}.path-card ul{padding-left:18px;margin:9px 0 12px}.path-card a{display:block;text-align:center;text-decoration:none;color:white;border-radius:14px;padding:13px;background:linear-gradient(135deg,#c47eb4,#7258a4);margin-top:12px}.soft-btn{display:block;text-align:center;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px;background:rgba(255,255,255,.05);margin-top:9px}.result-divider{text-align:center;color:#cbbcd2;font-size:11px;letter-spacing:.12em;margin:26px 0 12px}.tiny-note{font-size:10px!important;color:#baaec2!important}.quote-panel{border-left:2px solid var(--pink);padding:4px 0 4px 14px;margin:12px 0;color:#f6eafa;font-size:14px;line-height:1.9}.route-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.route-mini{padding:13px;border-radius:16px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.035)}.route-mini b{display:block;font-size:12px;margin-bottom:4px}.route-mini span{font-size:10px;line-height:1.6;color:#cdbfd5}@media(max-width:520px){.route-grid{grid-template-columns:1fr}.chapter{padding:17px}.chapter p{font-size:12.5px}.chapter h3{font-size:19px}}
+@media(max-width:520px){.legend{grid-template-columns:1fr}.qcard{padding:16px 13px;border-radius:22px}.choice span{font-size:12px;padding:13px}.matrix{grid-template-columns:1fr}.stagebar{font-size:8px}}
+
+/* V7.4: 診断画面をシンプル化。情報は結果側に集約 */
+.hero{padding:6px 8px 14px}.hero .cat{font-size:28px}.hero h1{font-size:clamp(27px,7vw,40px);margin:4px 0 5px}.hero p{font-size:12px;line-height:1.7;margin:3px auto}.hero p:last-of-type{max-width:560px}.legend{display:none!important}.progressbox{top:56px;margin-bottom:12px;padding:9px 11px;border-radius:15px}.stagebar{font-size:10px}.qcard{padding:19px 15px 17px;border-radius:24px}.scene{background:none;border:0;border-radius:0;padding:0;margin:0 0 9px;text-align:center}.scene small{display:inline-block;font-size:12px;color:var(--gold);letter-spacing:.08em;border:1px solid rgba(255,255,255,.12);padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.04)}.scene p{display:none!important}.scene em{margin-top:8px;font-size:11px;line-height:1.65;color:#d9cfe0}.qmeta{justify-content:center;margin-top:6px;font-size:10px}.qmeta b{font-size:20px}.qcard h2{text-align:center;font-size:clamp(20px,5vw,25px);line-height:1.6;margin:8px auto 15px;max-width:640px}.hint{display:none}.choices{gap:9px}.choice span{padding:14px 14px;border-radius:15px;font-size:13px;line-height:1.65}.nav{margin-top:14px}.nav button{padding:10px 13px}.result-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:0 0 14px}.result-nav span{text-align:center;padding:8px 4px;border-radius:13px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.035);font-size:10px;color:#dfd4e4}.result-accordion{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045);border-radius:18px;overflow:hidden}.result-accordion summary{list-style:none;display:flex;align-items:center;gap:11px;padding:15px 16px;cursor:pointer}.result-accordion summary::-webkit-details-marker{display:none}.result-accordion summary>.acc-emoji{font-size:22px;width:30px;text-align:center}.result-accordion summary>div{min-width:0;flex:1}.result-accordion summary small{display:block;color:#cbbfd2;font-size:8px;letter-spacing:.13em;margin-bottom:3px}.result-accordion summary b{display:block;font-size:13px;line-height:1.5;font-weight:500;color:#fff}.result-accordion summary i{font-style:normal;color:#d7cadc;font-size:18px;transition:.2s}.result-accordion[open] summary i{transform:rotate(45deg)}.accordion-body{padding:0 16px 16px}.accordion-body p{font-size:12px;line-height:1.95;color:#e5dbe8;margin:0 0 11px}.accordion-body p:last-child{margin-bottom:0}.accordion-body .quote-panel{font-size:13px;line-height:1.9}.results{gap:9px}.paid-head{margin-top:22px;text-align:center}.paid-head .icons{font-size:22px;letter-spacing:.18em}.paid-head h3{font-weight:500;font-size:20px;margin:7px 0 5px}.paid-head p{font-size:11px;color:#d7cbdc;line-height:1.8;margin:0 0 12px}
+@media(max-width:520px){.wrap{width:min(100% - 18px,760px);padding-top:10px}.hero{padding-bottom:10px}.hero p:first-of-type{font-size:11px}.progressbox{border-radius:14px}.qcard{padding:16px 12px;border-radius:20px}.choice span{font-size:12px;padding:13px 12px}.result-nav{grid-template-columns:repeat(4,1fr);gap:5px}.result-nav span{font-size:9px;padding:7px 2px}.result-accordion summary{padding:14px 12px}.accordion-body{padding:0 13px 14px}}
+
+.result-next{margin:34px 0 12px;text-align:center}.result-next button{width:min(420px,100%);padding:17px 20px;border-radius:999px;border:1px solid rgba(255,232,247,.25);background:linear-gradient(135deg,#c56ab6,#69448e);color:#fff;font:inherit;font-weight:700;font-size:17px;box-shadow:0 16px 40px rgba(67,31,91,.28)}.result-next p{font-size:12px;color:#bfaec8;margin-top:10px}.beyond-result{margin-top:22px}.beyond-intro{padding:18px 20px;margin-bottom:16px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);line-height:1.9}.beyond-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.beyond-card{padding:20px 18px;border-radius:22px;background:linear-gradient(160deg,rgba(54,31,72,.86),rgba(23,17,39,.92));border:1px solid rgba(240,211,237,.14);min-height:230px}.beyond-card .beyond-icon{font-size:30px}.beyond-card small{display:block;margin:13px 0 7px;color:#d8b5cf;letter-spacing:.14em}.beyond-card h3{margin:0 0 8px;font-size:20px}.beyond-card p{color:#d8cedc;line-height:1.8;font-size:13px}.beyond-card button,.result-preview .buy-link{display:block;width:100%;box-sizing:border-box;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,229,246,.2);background:rgba(218,135,194,.14);color:#fff;text-align:center;text-decoration:none;font:inherit;font-weight:700}.result-preview{margin-top:16px;padding:24px 20px;border-radius:24px;background:linear-gradient(160deg,rgba(49,29,67,.96),rgba(19,15,34,.97));border:1px solid rgba(244,217,239,.14)}.result-preview .preview-kicker{color:#d6b2ce;letter-spacing:.15em;font-size:10px}.result-preview h3{font-size:23px;margin:8px 0 14px}.result-preview p{line-height:2;color:#e4dbe7}.result-preview .preview-lock{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.09);color:#cbbdce}.result-preview .price{font-size:21px;color:#fff;font-weight:700}@media(max-width:700px){.beyond-grid{grid-template-columns:1fr}.beyond-card{min-height:0}}
+
+.result-choice{text-align:center}.result-choice>p{margin:0 0 16px;color:rgba(255,255,255,.78)}.result-choice-grid{display:grid;grid-template-columns:1fr;gap:12px}.result-choice-grid button,.result-choice-btn{box-sizing:border-box;width:100%;min-height:58px;display:flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid rgba(224,203,255,.28);border-radius:18px;background:linear-gradient(135deg,rgba(123,72,154,.78),rgba(55,85,120,.72));color:#fff;font:inherit;letter-spacing:.04em;cursor:pointer}.result-choice-sub{background:rgba(19,13,35,.58);color:rgba(255,255,255,.82)}
+.result-route-nav{margin-top:22px;padding:18px;border-radius:22px;border:1px solid rgba(229,208,245,.13);background:rgba(21,15,35,.58)}.result-route-nav p{margin:0 0 12px;text-align:center;color:rgba(255,255,255,.68);font-size:12px}.result-route-nav .route-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.result-route-nav a{min-height:52px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(224,203,255,.24);border-radius:16px;background:linear-gradient(135deg,rgba(82,64,120,.72),rgba(48,76,105,.64));color:#fff;text-decoration:none;font-size:14px}.result-route-nav a:last-child{background:rgba(18,13,31,.66);color:rgba(255,255,255,.82)}@media(max-width:520px){.result-route-nav .route-grid{grid-template-columns:1fr}}
+
+.save-garden{margin:28px 0 14px;padding:20px;border-radius:22px;border:1px solid rgba(239,215,255,.18);background:linear-gradient(145deg,rgba(71,45,92,.72),rgba(23,18,39,.82));text-align:center}.save-garden h3{margin:0 0 8px;font-size:20px}.save-garden p{margin:0 0 14px;color:#d8cedd;line-height:1.8;font-size:13px}.save-garden button{width:100%;padding:15px;border:1px solid rgba(255,231,248,.22);border-radius:16px;background:linear-gradient(135deg,#b95fab,#68438d);color:#fff;font:inherit;font-weight:700}.save-modal{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(7,5,15,.76);backdrop-filter:blur(8px)}.save-modal[hidden]{display:none}.save-modal-card{width:min(520px,100%);padding:24px;border-radius:24px;background:linear-gradient(160deg,#22132f,#100b1c);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 70px rgba(0,0,0,.42)}.save-modal-card h2{margin:4px 0 10px}.save-modal-card p{color:#d8cedd;line-height:1.8}.save-modal-row{display:flex;gap:8px;margin-top:14px}.save-modal-row input{flex:1;min-width:0;padding:13px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff}.save-modal-row button,.save-modal-close{padding:13px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#b95fab,#68438d);color:#fff}.save-modal-close{width:100%;margin-top:10px;background:rgba(255,255,255,.06)}.save-status{min-height:1.6em;margin-top:10px;font-size:12px}.save-success{padding:16px;margin-top:14px;border-radius:16px;background:rgba(112,203,170,.10);border:1px solid rgba(112,203,170,.22)}@media(max-width:520px){.save-modal-row{flex-direction:column}}
+
+
+/* V11.0 DIAGNOSIS UX: readable for 30-50s, calm one-task-per-screen */
+body{font-size:18px;line-height:1.8;letter-spacing:.015em}
+.top{max-width:820px;margin:0 auto;padding:18px 22px}.top a{font-size:15px;min-height:44px;display:inline-flex;align-items:center}.wrap{max-width:820px;margin:0 auto;padding:20px 22px 64px}.intro{margin:18px 0 28px}.intro h1{font-size:clamp(30px,4vw,42px);line-height:1.4}.intro p{font-size:16px;line-height:1.8}.stage{font-size:13px}.progress{height:8px}.question{padding:28px 26px;border-radius:24px}.question .step{font-size:13px}.question h2{font-size:25px;line-height:1.55;margin:8px 0 22px}.choices{gap:12px}.choice{min-height:68px;padding:16px 18px;border-radius:16px;font-size:17px;line-height:1.6;text-align:left}.choice input{width:20px;height:20px;flex:0 0 auto}.nav{margin-top:20px;gap:12px}.nav button{min-height:54px;padding:12px 18px;font-size:16px;border-radius:14px}.nav .next{font-size:17px;font-weight:700}.result{max-width:920px;margin:0 auto;padding:28px 22px 72px}.result p,.accordion-body p,.summary-card p{font-size:17px;line-height:1.9}.result h2{font-size:32px}.result h3{font-size:22px;line-height:1.5}.result-divider{font-size:13px}.result-nav span{font-size:12px}.result-accordion summary{min-height:72px;padding:16px}.result-accordion summary b{font-size:18px}.accordion-body{padding:2px 18px 22px}.summary-card,.save-garden,.result-choice,.beyond-intro,.beyond-card,.result-preview{padding:22px;border-radius:20px}.save-garden h3{font-size:21px}.save-garden p{font-size:15px}.save-garden button,.result-choice-grid button,.result-choice-btn,.beyond-card button,.result-preview .buy-link{min-height:54px;font-size:16px}.result-choice>p{font-size:16px}.beyond-card p{font-size:15px}.result-preview p{font-size:16px}.result-route-nav p{font-size:14px}.result-route-nav a{min-height:52px;font-size:15px}
+@media(max-width:640px){body{font-size:17px}.top{padding:12px 16px}.wrap{padding:12px 16px 48px}.intro{margin:10px 0 20px}.intro h1{font-size:29px}.intro p{font-size:15px}.stage-map{gap:5px;overflow-x:auto;padding-bottom:4px}.stage{white-space:nowrap;font-size:11px;padding:7px 9px}.question{padding:22px 18px;border-radius:20px}.question h2{font-size:22px;line-height:1.55;margin-bottom:18px}.choice{min-height:64px;padding:14px 15px;font-size:16px}.nav{grid-template-columns:1fr 1.4fr}.nav button{font-size:15px}.result{padding:18px 16px 54px}.result p,.accordion-body p,.summary-card p{font-size:16px}.result h3{font-size:20px}.result-nav{position:sticky;top:8px;z-index:20;background:rgba(21,17,38,.93);backdrop-filter:blur(12px);padding:6px;border-radius:14px}.result-nav span{font-size:10px}.result-accordion summary{padding:15px 12px}.result-accordion summary b{font-size:17px}.accordion-body{padding:0 14px 18px}.summary-card,.save-garden,.result-choice,.beyond-card,.result-preview{padding:18px}.beyond-card h3{font-size:20px}}
+.diagnosis-help{margin-top:8px;color:#d9cddd;font-size:15px}.choice:has(input:checked){outline:2px solid rgba(242,181,221,.55);outline-offset:1px}
+
+/* V11.4 DIAGNOSIS: one question + answers inside one mobile viewport */
+.save-garden .garden-name-input{width:100%;padding:14px 15px;margin:6px 0 12px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-size:16px}.save-garden .garden-name-input::placeholder{color:#aa9daf}.result-choice-grid{grid-template-columns:repeat(2,1fr)}.result-choice-btn.read-niwa{background:linear-gradient(135deg,rgba(80,111,130,.82),rgba(71,61,116,.82))}
+@media(max-width:640px){
+ .top{min-height:50px;padding:7px 11px}.top a{min-height:36px;padding:6px 10px;font-size:13px}.brand{font-size:11px}.wrap{width:100%;padding:5px 9px 22px}.hero{display:none!important}.progressbox{position:sticky;top:50px;margin:0 0 5px;padding:6px 8px;border-radius:12px}.progline{height:4px}.stagebar{margin-top:5px;font-size:8px}.qcard{border-radius:18px;padding:10px 11px 11px;box-shadow:0 12px 35px rgba(0,0,0,.24)}.scene{margin:0 0 3px}.scene small{font-size:11px;padding:3px 8px}.scene em{display:none}.qmeta{margin-top:2px}.qmeta b{font-size:19px}.qcard h2{font-size:clamp(20px,5.7vw,24px);line-height:1.42;margin:4px auto 9px}.choices{gap:7px}.choice span{min-height:54px;padding:10px 12px;border-radius:13px;font-size:16px;line-height:1.42;display:flex;align-items:center}.nav{margin-top:7px}.nav button{min-height:40px;padding:7px 11px;font-size:13px}.qcard:first-of-type .prev{visibility:hidden}.result-button{display:none!important}.result-choice-grid{grid-template-columns:1fr}.result{padding:10px 12px 44px}
+}
+@media(max-width:390px) and (max-height:720px){.stagebar{display:none}.progressbox{padding:5px 7px}.qcard h2{font-size:19px;margin-bottom:7px}.choice span{min-height:48px;font-size:15px;padding:8px 10px}.nav{margin-top:5px}}
+</style>
+<style>
+.jewel-key{max-width:760px;margin:14px auto 0;display:flex;gap:7px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}.jewel-key::-webkit-scrollbar{display:none}.jewel-chip{flex:0 0 auto;border:1px solid rgba(255,255,255,.18);background:rgba(24,15,50,.38);backdrop-filter:blur(10px);border-radius:999px;padding:7px 10px;font-size:12px;color:#f8f3ff}.jewel-chip span{font-size:17px;margin-right:4px}.share .matrix b{line-height:1.7}.gemicon{font-size:54px!important;filter:drop-shadow(0 0 14px rgba(255,255,255,.35))}
+
+.result-next{margin:34px 0 12px;text-align:center}.result-next button{width:min(420px,100%);padding:17px 20px;border-radius:999px;border:1px solid rgba(255,232,247,.25);background:linear-gradient(135deg,#c56ab6,#69448e);color:#fff;font:inherit;font-weight:700;font-size:17px;box-shadow:0 16px 40px rgba(67,31,91,.28)}.result-next p{font-size:12px;color:#bfaec8;margin-top:10px}.beyond-result{margin-top:22px}.beyond-intro{padding:18px 20px;margin-bottom:16px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);line-height:1.9}.beyond-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.beyond-card{padding:20px 18px;border-radius:22px;background:linear-gradient(160deg,rgba(54,31,72,.86),rgba(23,17,39,.92));border:1px solid rgba(240,211,237,.14);min-height:230px}.beyond-card .beyond-icon{font-size:30px}.beyond-card small{display:block;margin:13px 0 7px;color:#d8b5cf;letter-spacing:.14em}.beyond-card h3{margin:0 0 8px;font-size:20px}.beyond-card p{color:#d8cedc;line-height:1.8;font-size:13px}.beyond-card button,.result-preview .buy-link{display:block;width:100%;box-sizing:border-box;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,229,246,.2);background:rgba(218,135,194,.14);color:#fff;text-align:center;text-decoration:none;font:inherit;font-weight:700}.result-preview{margin-top:16px;padding:24px 20px;border-radius:24px;background:linear-gradient(160deg,rgba(49,29,67,.96),rgba(19,15,34,.97));border:1px solid rgba(244,217,239,.14)}.result-preview .preview-kicker{color:#d6b2ce;letter-spacing:.15em;font-size:10px}.result-preview h3{font-size:23px;margin:8px 0 14px}.result-preview p{line-height:2;color:#e4dbe7}.result-preview .preview-lock{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.09);color:#cbbdce}.result-preview .price{font-size:21px;color:#fff;font-weight:700}@media(max-width:700px){.beyond-grid{grid-template-columns:1fr}.beyond-card{min-height:0}}
+</style>
+
+<style>
+/* V11.5 DIAGNOSIS MOBILE: question + 3 answers + navigation in one viewport */
+@media(max-width:640px){
+ body{font-size:16px;overflow-x:hidden}
+ .top{height:44px;min-height:44px;padding:5px 9px}.top a{min-height:32px;padding:4px 9px;font-size:12px}.brand{font-size:10px}
+ .wrap{width:100%;padding:4px 7px 12px}
+ #quiz{min-height:calc(100dvh - 48px)}
+ .hero{display:none!important}
+ .progressbox{position:sticky;top:44px;margin:0 0 4px;padding:5px 7px;border-radius:10px}
+ .progline{height:4px}.stagebar{margin-top:4px;font-size:7.5px}
+ .qcard.active{display:flex;flex-direction:column;justify-content:flex-start;min-height:calc(100dvh - 91px);max-height:calc(100dvh - 91px);overflow:hidden;border-radius:16px;padding:8px 9px 8px}
+ .scene{margin:0 0 1px}.scene small{font-size:10px;padding:2px 7px}.scene em,.scene p,.hint{display:none!important}
+ .qmeta{margin:0;justify-content:center;line-height:1.15}.qmeta b{font-size:18px}.qmeta span{font-size:10px}
+ .qcard h2{font-size:clamp(20px,5.8vw,24px);line-height:1.34;margin:4px auto 7px;max-width:96%}
+ .choices{display:grid;grid-template-rows:repeat(3,minmax(48px,auto));gap:6px;flex:1;min-height:0}
+ .choice{min-height:0}.choice span{height:100%;min-height:48px;padding:8px 11px;border-radius:12px;font-size:15.5px;line-height:1.34;display:flex;align-items:center}
+ .nav{margin-top:6px;gap:7px;flex:0 0 auto}.nav button{min-height:38px;padding:6px 10px;font-size:12.5px}.nav .next{font-size:13px}.final-auto-note{font-size:12px;display:flex;align-items:center;justify-content:center;flex:1;color:#d8cadf}
+ .qcard:first-of-type .prev{visibility:hidden}
+ .result{padding:10px 11px 42px}
+}
+@media(max-width:390px) and (max-height:700px){
+ .stagebar{display:none}.qcard.active{min-height:calc(100dvh - 78px);max-height:calc(100dvh - 78px)}.qcard h2{font-size:19px;margin:2px auto 5px}.choice span{font-size:14.5px;min-height:44px;padding:6px 9px}.nav{margin-top:4px}.nav button{min-height:34px}
+}
+</style>
+</head><body class="nojs"><header class="top"><a href="./index.html">← 庭へ戻る</a><span class="brand">ENNIA 1944</span></header><main class="wrap"><section id="quiz"><div class="hero"><div class="cat">🐈</div><p>「地下庭園へようこそ。じゃあ、さっそく行きましょうか」</p><h1>地下庭園を歩く</h1><p>正解はありません。最初に少し心が動いた方へ。</p><div class="legend"><div><b>💎 宝石</b>あなたが大切にしているもの</div><div><b>🌷 花</b>あなたを支えてきた生命の向き</div><div><b>✨ カガヤキ</b>あなたなりの光り方</div></div></div><div class="progressbox"><div class="progline"><div class="prog" id="prog"></div></div><div class="stagebar"><span>🌷 花</span><span>💗 ハート</span><span>🌙 ヘッド</span><span>🔥 パワー</span><span>💎 最深部</span></div></div><form id="form"><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>1</b><span>/ 30</span></div>
+<h2>庭に入って最初に見つけたい場所は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q1" required="" type="radio" value="sp"/><span>温かく休めて、必要なものが揃う小さな部屋</span></label><label class="choice"><input name="q1" required="" type="radio" value="sx"/><span>たった一人と深く話せる、秘密の東屋</span></label><label class="choice"><input name="q1" required="" type="radio" value="so"/><span>人の気配があり、自然に輪へ入れる広場</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>2</b><span>/ 30</span></div>
+<h2>長い道を歩く前、いちばん先に確かめたいのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q2" required="" type="radio" value="sp"/><span>水や食べ物、体力が足りているか</span></label><label class="choice"><input name="q2" required="" type="radio" value="sx"/><span>一緒に歩きたい人との気持ちがつながっているか</span></label><label class="choice"><input name="q2" required="" type="radio" value="so"/><span>自分がどの場所にいて、誰と関わるのか</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>3</b><span>/ 30</span></div>
+<h2>庭が急に静かになりました。落ち着きを取り戻しやすいのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q3" required="" type="radio" value="sp"/><span>自分の居場所を整え、体を休める</span></label><label class="choice"><input name="q3" required="" type="radio" value="sx"/><span>信頼する人と深く言葉を交わす</span></label><label class="choice"><input name="q3" required="" type="radio" value="so"/><span>周囲の様子や人とのつながりを確認する</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>4</b><span>/ 30</span></div>
+<h2>あなたが無意識に守りやすいものは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q4" required="" type="radio" value="sp"/><span>生活の安定、体調、時間、お金</span></label><label class="choice"><input name="q4" required="" type="radio" value="sx"/><span>特別な相手との濃いつながり</span></label><label class="choice"><input name="q4" required="" type="radio" value="so"/><span>所属する場所での関係や役割</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>5</b><span>/ 30</span></div>
+<h2>新しい庭へ招かれました。最初に気になるのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q5" required="" type="radio" value="sp"/><span>ここで無理なく過ごせるか</span></label><label class="choice"><input name="q5" required="" type="radio" value="sx"/><span>誰と特別に惹かれ合えそうか</span></label><label class="choice"><input name="q5" required="" type="radio" value="so"/><span>ここで自分はどんな位置にいるか</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌷 花の小径">
+<div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
+<div class="qmeta"><b>6</b><span>/ 30</span></div>
+<h2>疲れた日に自然と戻りたくなる場所は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q6" required="" type="radio" value="sp"/><span>安心できる自分の巣</span></label><label class="choice"><input name="q6" required="" type="radio" value="sx"/><span>心を預けられる一人のそば</span></label><label class="choice"><input name="q6" required="" type="radio" value="so"/><span>自分の居場所だと思える共同体</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>7</b><span>/ 30</span></div>
+<h2>誰かに見つけてもらえるなら、どんな自分を見つけてほしい？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q7" required="" type="radio" value="2"/><span>その人を大切にできる私</span></label><label class="choice"><input name="q7" required="" type="radio" value="3"/><span>価値を生み、力を発揮できる私</span></label><label class="choice"><input name="q7" required="" type="radio" value="4"/><span>ほかの誰でもない私</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>8</b><span>/ 30</span></div>
+<h2>胸の奥がいちばん冷たくなりそうなのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q8" required="" type="radio" value="2"/><span>大切な人に「あなたはいらない」と思われること</span></label><label class="choice"><input name="q8" required="" type="radio" value="3"/><span>何をしても価値を示せないこと</span></label><label class="choice"><input name="q8" required="" type="radio" value="4"/><span>自分が何者なのか分からなくなること</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>9</b><span>/ 30</span></div>
+<h2>褒められたとき、より深く届きやすい言葉は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q9" required="" type="radio" value="2"/><span>「あなたがいてくれてよかった」</span></label><label class="choice"><input name="q9" required="" type="radio" value="3"/><span>「あなたに任せてよかった」</span></label><label class="choice"><input name="q9" required="" type="radio" value="4"/><span>「その感性、あなたにしかないね」</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>10</b><span>/ 30</span></div>
+<h2>傷ついた夜、ひとつだけ灯りをともせるなら？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q10" required="" type="radio" value="2"/><span>大切な人と、まだ温かくつながっている灯り</span></label><label class="choice"><input name="q10" required="" type="radio" value="3"/><span>「私はまだできる」と思える手応えの灯り</span></label><label class="choice"><input name="q10" required="" type="radio" value="4"/><span>本当の気持ちに名前をつけてくれる灯り</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>11</b><span>/ 30</span></div>
+<h2>誰かが庭を訪ねてきました。つい整えてしまう場所は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q11" required="" type="radio" value="2"/><span>相手が安心して過ごせる場所</span></label><label class="choice"><input name="q11" required="" type="radio" value="3"/><span>「ちゃんとしている」と伝わる場所</span></label><label class="choice"><input name="q11" required="" type="radio" value="4"/><span>自分にしか作れない景色が見える場所</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💗 ハートの間">
+<div class="scene"><small>💗 ハートの間</small><p>ここでは、あなたが「どんな自分でありたいか」を見つめます。人からどう見えるかではなく、心の奥で価値を感じる瞬間を辿ります。</p><em>🐈「誰かに見せる答えじゃなくていいですよ」</em></div>
+<div class="qmeta"><b>12</b><span>/ 30</span></div>
+<h2>宝石にひとことだけ刻んでもらえるなら？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q12" required="" type="radio" value="2"/><span>「愛されるあたたかさ」</span></label><label class="choice"><input name="q12" required="" type="radio" value="3"/><span>「価値を形にする光」</span></label><label class="choice"><input name="q12" required="" type="radio" value="4"/><span>「ほかにない私の色」</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>13</b><span>/ 30</span></div>
+<h2>見たことのない扉が現れました。最初にしたいのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q13" required="" type="radio" value="5"/><span>仕組みを観察して、どう開くのか理解する</span></label><label class="choice"><input name="q13" required="" type="radio" value="6"/><span>罠や危険がないか、手がかりを確かめる</span></label><label class="choice"><input name="q13" required="" type="radio" value="7"/><span>別の入口や、もっと面白い道も探してみる</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>14</b><span>/ 30</span></div>
+<h2>地図の先が真っ白です。いちばん不安なのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q14" required="" type="radio" value="5"/><span>何も分からず、自分で対処できないこと</span></label><label class="choice"><input name="q14" required="" type="radio" value="6"/><span>頼れる目印がなく、選択を間違えるかもしれないこと</span></label><label class="choice"><input name="q14" required="" type="radio" value="7"/><span>道がひとつしかなく、そこから動けなくなること</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>15</b><span>/ 30</span></div>
+<h2>夜道で「これなら歩ける」と思えるのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q15" required="" type="radio" value="5"/><span>道の仕組みを理解できたとき</span></label><label class="choice"><input name="q15" required="" type="radio" value="6"/><span>安全を確かめられる目印があるとき</span></label><label class="choice"><input name="q15" required="" type="radio" value="7"/><span>行き止まりでも別の道を選べると分かったとき</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>16</b><span>/ 30</span></div>
+<h2>突然、橋が通れなくなりました。最初の反応に近いのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q16" required="" type="radio" value="5"/><span>状況を把握するため、少し立ち止まる</span></label><label class="choice"><input name="q16" required="" type="radio" value="6"/><span>何が起きたのか、危険はないか確認する</span></label><label class="choice"><input name="q16" required="" type="radio" value="7"/><span>じゃあ別ルートへ、と次の可能性を探す</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>17</b><span>/ 30</span></div>
+<h2>迷っている旅人に声をかけるなら？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q17" required="" type="radio" value="5"/><span>地図を整理して、道の構造を一緒に見る</span></label><label class="choice"><input name="q17" required="" type="radio" value="6"/><span>見落としている危険や目印を一緒に確かめる</span></label><label class="choice"><input name="q17" required="" type="radio" value="7"/><span>まだ試していない道をいくつか見つける</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🌙 ヘッドの間">
+<div class="scene"><small>🌙 ヘッドの間</small><p>霧の深い場所では、不確かさへの向き合い方が見えてきます。理解する、確かめる、可能性を探す。どれも、生きるための知恵です。</p><em>🐈「迷うこと自体にも、その人らしさが出るんですよ」</em></div>
+<div class="qmeta"><b>18</b><span>/ 30</span></div>
+<h2>考えすぎて霧が濃くなったとき、起こりやすいのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q18" required="" type="radio" value="5"/><span>いったん一人になって、情報を遮りたくなる</span></label><label class="choice"><input name="q18" required="" type="radio" value="6"/><span>同じ道を何度も確かめ直したくなる</span></label><label class="choice"><input name="q18" required="" type="radio" value="7"/><span>別の景色を見て、気持ちを切り替えたくなる</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>19</b><span>/ 30</span></div>
+<h2>誰かが大切な花壇へ踏み込みました。最初に湧くものは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q19" required="" type="radio" value="1"/><span>「それは違う」と、あるべき線を引き直したい</span></label><label class="choice"><input name="q19" required="" type="radio" value="8"/><span>「そこから出て」と、はっきり押し返したい</span></label><label class="choice"><input name="q19" required="" type="radio" value="9"/><span>まず争いを大きくせず、静かに距離を取りたい</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>20</b><span>/ 30</span></div>
+<h2>庭の境界に柵を作るなら？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q20" required="" type="radio" value="1"/><span>誰にとっても筋の通った境界にする</span></label><label class="choice"><input name="q20" required="" type="radio" value="8"/><span>越えてほしくない場所を明確に示す</span></label><label class="choice"><input name="q20" required="" type="radio" value="9"/><span>必要な場所だけ、穏やかに閉じる</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>21</b><span>/ 30</span></div>
+<h2>石碑に「最も避けたいこと」が浮かぶなら？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q21" required="" type="radio" value="1"/><span>自分が間違った、よくない存在になること</span></label><label class="choice"><input name="q21" required="" type="radio" value="8"/><span>誰かに支配され、自分の力を奪われること</span></label><label class="choice"><input name="q21" required="" type="radio" value="9"/><span>大切なつながりが壊れ、平穏を失うこと</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>22</b><span>/ 30</span></div>
+<h2>3人の旅人の意見が割れました。あなたが取りやすい役割は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q22" required="" type="radio" value="1"/><span>より納得できる形へ整える</span></label><label class="choice"><input name="q22" required="" type="radio" value="8"/><span>必要ならぶつかってでも、言うべきことを言う</span></label><label class="choice"><input name="q22" required="" type="radio" value="9"/><span>みんなが落ち着ける着地点を探す</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>23</b><span>/ 30</span></div>
+<h2>怒りが赤い光になって現れたら、あなたは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q23" required="" type="radio" value="1"/><span>正しく使える形まで抑え、整えようとする</span></label><label class="choice"><input name="q23" required="" type="radio" value="8"/><span>必要な力として、その場で外へ出す</span></label><label class="choice"><input name="q23" required="" type="radio" value="9"/><span>光に気づくまで時間がかかるか、いったん飲み込む</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="🔥 パワーの間">
+<div class="scene"><small>🔥 パワーの間</small><p>ここでは、境界・怒り・守る力に触れます。強さの大きさではなく、力をどんな形で使うかを見ています。</p><em>🐈「強いか弱いかじゃなくて、どう守るか、です」</em></div>
+<div class="qmeta"><b>24</b><span>/ 30</span></div>
+<h2>庭を守れた、と感じる瞬間は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q24" required="" type="radio" value="1"/><span>乱れていたものを、納得できる形へ戻せたとき</span></label><label class="choice"><input name="q24" required="" type="radio" value="8"/><span>守るべきものを、自分の力で守れたとき</span></label><label class="choice"><input name="q24" required="" type="radio" value="9"/><span>誰も追い詰めず、安心できる余白を残せたとき</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>25</b><span>/ 30</span></div>
+<h2>誰にも見られない庭の奥で、それでも守り続けたいものは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q25" required="" type="radio" value="2"/><span>愛やつながり</span></label><label class="choice"><input name="q25" required="" type="radio" value="3"/><span>自分の価値や手応え</span></label><label class="choice"><input name="q25" required="" type="radio" value="4"/><span>自分だけの意味や色</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>26</b><span>/ 30</span></div>
+<h2>霧の中で足場が消えそうなとき、最後に頼りたいものは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q26" required="" type="radio" value="5"/><span>理解できること</span></label><label class="choice"><input name="q26" required="" type="radio" value="6"/><span>信じられる手がかり</span></label><label class="choice"><input name="q26" required="" type="radio" value="7"/><span>まだ選べる可能性</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>27</b><span>/ 30</span></div>
+<h2>守りたい庭を傷つけられたとき、もっとも自分らしい力は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q27" required="" type="radio" value="1"/><span>正しい形へ整える力</span></label><label class="choice"><input name="q27" required="" type="radio" value="8"/><span>真正面から守る力</span></label><label class="choice"><input name="q27" required="" type="radio" value="9"/><span>壊さずに落ち着かせる力</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>28</b><span>/ 30</span></div>
+<h2>もし一つだけ失うなら、いちばん怖いのは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q28" required="" type="radio" value="2"/><span>大切な人との温かいつながり</span></label><label class="choice"><input name="q28" required="" type="radio" value="5"/><span>自分で対処できる感覚</span></label><label class="choice"><input name="q28" required="" type="radio" value="8"/><span>自分の人生を自分で決められる感覚</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>29</b><span>/ 30</span></div>
+<h2>もし一つだけ残せるなら、最後まで残したいものは？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q29" required="" type="radio" value="4"/><span>自分らしさ</span></label><label class="choice"><input name="q29" required="" type="radio" value="6"/><span>安心できる足場</span></label><label class="choice"><input name="q29" required="" type="radio" value="9"/><span>心の平穏</span></label></div>
+<div class="nav"><button class="prev" type="button">← ひとつ戻る</button><button class="next" type="button">次の道へ →</button></div>
+</fieldset><fieldset class="qcard" data-stage="💎 最深部">
+<div class="scene"><small>💎 最深部</small><p>ここまでの答えを重ねて、より根に近い願いと怖さを確かめます。最後の6問は、少しだけ胸の奥に近い質問です。</p><em>🐈「もう少しだけ。石の近くまで来ました」</em></div>
+<div class="qmeta"><b>30</b><span>/ 30</span></div>
+<h2>水面に映った自分へ、いちばん言ってあげたい言葉は？</h2>
+<p class="hint">いちばん「正しい」ではなく、少しだけ心が動くものを。</p>
+<div class="choices"><label class="choice"><input name="q30" required="" type="radio" value="2"/><span>そのままでも、ちゃんと愛されていい</span></label><label class="choice"><input name="q30" required="" type="radio" value="7"/><span>あなたには、まだ選べる道がある</span></label><label class="choice"><input name="q30" required="" type="radio" value="8"/><span>あなたの力は、守るために使っていい</span></label></div>
+<div class="nav final-nav"><button class="prev" type="button">← ひとつ戻る</button><span class="final-auto-note">選ぶと結果へ進みます ✦</span></div>
+</fieldset></form></section><section class="result" id="result"></section></main>
+<script src="./app-v116.js"></script>
+<script>
+document.body.classList.remove('nojs');
+(function(){
+const cards=[...document.querySelectorAll('.qcard')], prog=document.getElementById('prog');
+function show(i){cards.forEach((c,n)=>c.classList.toggle('active',n===i));prog.style.width=((i+1)/30*100)+'%';window.scrollTo({top:0,behavior:'smooth'})}
+cards.forEach((c,i)=>{const prev=c.querySelector('.prev'),next=c.querySelector('.next');if(prev)prev.onclick=()=>show(Math.max(0,i-1));if(next)next.onclick=()=>{if(!c.querySelector('input:checked'))return;if(i===cards.length-1)finish();else show(i+1)};c.querySelectorAll('input').forEach(r=>r.addEventListener('change',()=>{if(i===cards.length-1)setTimeout(finish,180);else setTimeout(()=>show(i+1),160)}))});
+const names={1:'ダイヤモンド',2:'ローズクォーツ',3:'シトリン',4:'オパール',5:'アメジスト',6:'サファイア',7:'トパーズ',8:'ルビー',9:'クリスタル'},gemEmoji={1:'💠',2:'🌸',3:'🌟',4:'🫧',5:'🔮',6:'🌌',7:'☀️',8:'❤️‍🔥',9:'❄️'},flowers={sp:'チューリップ',sx:'バラ',so:'ネモフィラ'};
+const centers={heart:[2,3,4],head:[5,6,7],power:[8,9,1]};
+const typeData={
+1:{title:'よりよい形へ、静かに整えていく人',core:'あなたの中心には「きちんとありたい」「自分なりに納得できる形を選びたい」という感覚があります。雑さや不誠実さに気づきやすく、自分にも周囲にも、少しでも良い形を渡そうとします。',daily:'約束を守る、抜けを直す、必要なことを先に整える。あなたの誠実さは、派手さより日常の細部に出やすいでしょう。',social:'真面目、誠実、信頼できる、細かいところまで見ている人と思われやすい一方、自分では「まだ足りない」と感じることもあります。',conflict:'「正しくしたい」と「もう力を抜きたい」が同居しやすい人です。',shade:'余裕がなくなるほど、間違い・雑さ・自分の至らなさが目につき、「もっとちゃんとしなきゃ」が強くなります。',light:'完璧ではなく「十分に誠実」を選び、終わりを決められると光が戻ります。'},
+2:{title:'優しさを、ちゃんと届く形にしたい人',core:'あなたの中心には、人との温かなつながりがあります。相手の表情や小さな変化を拾い、「いま何が必要だろう」と自然に考えやすい人です。愛情は気持ちだけでなく、役に立つ行動へ変わりやすいでしょう。',daily:'声をかける、覚えておく、先回りして用意する。大切な人ほど、生活の小さな場面にあなたの愛情が現れます。',social:'優しい、気が利く、話しかけやすい、一緒にいると安心すると受け取られやすいでしょう。',conflict:'「人を大切にしたい」と「私も大切にされたい」が同居しやすい人です。',shade:'人の必要を優先し続けると、自分の欲求が見えにくくなり、「こんなにしているのに」が心の奥に溜まることがあります。',light:'人に向ける気遣いを自分にも向け、欲しい・休みたい・手伝ってほしいを言えるほど、優しさが軽やかになります。'},
+3:{title:'自分の力を、目に見える価値へ変えていく人',core:'あなたの中心には「できる自分でいたい」「価値を形にしたい」という推進力があります。状況を読み、必要な姿へ切り替え、目標まで進む力を持っています。',daily:'何を求められているかを掴み、効率よく形にする。止まって考え続けるより、動きながら成果へ近づく場面で強さが出ます。',social:'頼もしい、要領がいい、行動が早い、結果を出す人と見られやすいでしょう。',conflict:'「価値を示したい」と「何もしない自分でもいたい」がぶつかることがあります。',shade:'成果や評価が自分の価値そのものに見え始めると、休むことに罪悪感が出たり、本音より期待される姿を優先したりします。',light:'結果が出ていない時間にも自分の価値を置き、何のために頑張るのかを自分へ戻せると光が整います。'},
+4:{title:'自分だけの色を、失わずに生きたい人',core:'あなたの中心には「ほかの誰でもない自分でいたい」という願いがあります。感情の濃淡や意味の違いを細やかに感じ、自分にしかない言葉や景色を大切にします。',daily:'「なんとなく」で流さず、自分が本当に感じていることへ名前をつける。人や作品の奥にあるニュアンスにも気づきやすいでしょう。',social:'感受性が豊か、独自の世界がある、深く考えている人と映りやすいでしょう。',conflict:'「深く分かってほしい」と「簡単には踏み込まれたくない」が同時にあります。',shade:'足りないものや失ったものへ意識が集まると、「自分だけ違う」「分かってもらえない」が濃くなりやすいです。',light:'感情を否定せず、それと同時に今ここにある小さな満足にも触れられると、独自性が孤立ではなく表現へ変わります。'},
+5:{title:'深く理解して、自分の足で世界を歩きたい人',core:'あなたの中心には「分かること」「自分で対処できること」への強い欲求があります。すぐ反応するより一度距離を取り、仕組みを理解してから動くことで安心を作ります。',daily:'調べる、整理する、観察する。必要な情報を集めてから、無駄なく関わろうとするでしょう。',social:'落ち着いている、詳しい、考えが深い、静かに頼れる人と思われやすいでしょう。',conflict:'「理解してから動きたい」と「世界とつながっていたい」が揺れやすい人です。',shade:'刺激や要求が多すぎると、エネルギーを守るために距離を取り、準備が整うまで外へ出にくくなることがあります。',light:'全部分かるまで待たず、小さく関わりながら理解を増やせると、知識が世界との橋になります。'},
+6:{title:'確かな足場を見つけ、大切なものを守る人',core:'あなたの中心には「信じられるものを確かめたい」という感覚があります。危険や矛盾を早めに見つけ、何が頼れるのかを検討することで、自分と大切な人の安全を守ろうとします。',daily:'確認する、備える、約束を覚える。簡単に信じないからこそ、一度信頼した相手や場所には粘り強く誠実です。',social:'慎重、責任感がある、よく考えている、信頼を大切にする人と見られやすいでしょう。',conflict:'「安心したい」と「確かめても不安が残る」が同居することがあります。',shade:'不安が強いほど、最悪の可能性を何度も検討し、答えを探して確認を重ねても落ち着きにくくなります。',light:'不安がゼロになるのを待たず、今ある情報の中から「ここまでは信じられる」を選べると、慎重さが勇気へ変わります。'},
+7:{title:'まだ見ぬ可能性へ、光を見つけにいく人',core:'あなたの中心には「選べる道を失いたくない」「人生の可能性を広げたい」という力があります。重たい状況でも別の入口を探し、面白さや希望へ視線を動かせます。',daily:'新しい案を出す、楽しい予定を作る、別ルートを見つける。停滞した空気を動かすのが得意です。',social:'明るい、発想が豊か、話題が多い、可能性を見つけるのが上手な人と映りやすいでしょう。',conflict:'「自由でいたい」と「本当は安心できる場所もほしい」が同居します。',shade:'苦しさに留まるのが難しいと、次の刺激や予定で気持ちを動かし続け、本当に痛かった場所を置き去りにすることがあります。',light:'次へ急ぐ前に今の気持ちへ少しだけ留まれると、明るさが逃避ではなく、本物の回復力になります。'},
+8:{title:'自分の力で、大切なものを守り抜く人',core:'あなたの中心には「自分の人生を自分で握っていたい」という力があります。不当な圧力や支配に敏感で、守るべきものがある場面では前へ出ることを恐れにくいでしょう。',daily:'曖昧なままにせず、必要ならはっきり言う。大切な人が傷つけられそうな時には、自分のこと以上に強くなれることがあります。',social:'芯が強い、頼れる、決断が早い、裏表が少ない人と見られやすいでしょう。',conflict:'「自分で守りたい」と「誰かに預けて休みたい」が深いところで同居します。',shade:'傷つく可能性が高いほど先に強く出たり、弱さを見せないために全部を自分で背負ったりしやすくなります。',light:'力を捨てるのではなく、信頼できる相手へ一部を預けても自分は失われないと感じられるほど、強さに柔らかさが加わります。'},
+9:{title:'穏やかな場所をつくり、人と世界をつなぐ人',core:'あなたの中心には「平穏を守りたい」「大切なつながりを壊したくない」という願いがあります。違う立場の気持ちを受け止め、急いで結論を出さず、場をなだらかにする力があります。',daily:'人の話を聞く、急かさない、ちょうどいい着地点を探す。あなたがいることで場の緊張が下がることがあります。',social:'穏やか、話しやすい、受け止めてくれる、争いを大きくしない人と見られやすいでしょう。',conflict:'「平穏でいたい」と「本当は自分の意思も通したい」が同居します。',shade:'波風を避けることを優先しすぎると、自分の怒りや希望が後回しになり、「何がしたいか分からない」状態になりやすいです。',light:'小さな「嫌だ」「私はこうしたい」を外へ出せるほど、平穏は自己消失ではなく、自分も含めた調和になります。'}
+};
+const wingText={
+'1-9':'ダイヤモンドの厳密さにクリスタルの穏やかさが混ざります。正しさを押しつけるより、静かに整え、長く続く形へ戻そうとする光です。','1-2':'ダイヤモンドの誠実さにローズクォーツの温かさが重なります。「正しいだけでなく、人のためになる形にしたい」と考えやすい光です。',
+'2-1':'ローズクォーツの温かさにダイヤモンドの責任感が重なります。優しいだけで終わらず、「本当に役立つ形までちゃんとしたい」と動きやすい光です。','2-3':'ローズクォーツの対人感覚にシトリンの行動力が加わります。相手を喜ばせるだけでなく、魅力的で頼れる存在として関係を前へ進めやすい光です。',
+'3-2':'シトリンの達成力にローズクォーツの対人感覚が重なります。成果だけでなく「誰に届くか」をよく見て、人との関係を力に変えやすい光です。','3-4':'シトリンの実行力にオパールの個性が加わります。結果を出すだけでなく、「自分にしか作れない形」で価値を示したい光です。',
+'4-3':'オパールの独自性にシトリンの表現力が加わります。内側の世界を抱えるだけでなく、作品や行動として外へ見せる力が強まりやすいでしょう。','4-5':'オパールの感受性にアメジストの深さが重なります。感情をすぐ外へ出すより、意味を掘り下げ、自分だけの理解へ育てていく光です。',
+'5-4':'アメジストの分析力にオパールの感性が加わります。事実だけでなく、その奥にある意味や独自の視点まで掘り下げる光です。','5-6':'アメジストの理解力にサファイアの検証力が重なります。知るだけでなく「本当に信頼できるか」まで確かめ、堅実な知識へ変える光です。',
+'6-5':'サファイアの慎重さにアメジストの分析力が加わります。不安を勢いで消すより、情報を集めて構造を理解し、確かな足場を作ろうとします。','6-7':'サファイアの警戒心にトパーズの可能性探索が加わります。危険を見ながらも別ルートを探し、重さの中に抜け道を作る光です。',
+'7-6':'トパーズの自由さにサファイアの慎重さが混ざります。新しい道へ惹かれながらも、完全な無謀ではなく「大丈夫そうか」を確かめる光です。','7-8':'トパーズの拡張力にルビーの突破力が加わります。面白そうと思った方向へ勢いよく進み、閉塞した状況そのものを動かす光です。',
+'8-7':'ルビーの強さにトパーズの快活さが重なります。守るだけでなく、自分から状況を動かし、自由を取り戻そうとするエネルギーがあります。','8-9':'ルビーの強さにクリスタルの落ち着きが混ざります。普段はどっしり構えつつ、越えてはいけない線でははっきり力を出す光です。',
+'9-8':'クリスタルの穏やかさの奥にルビーの芯があります。争いを望まなくても、大切なものを守る局面では意外な強さが現れます。','9-1':'クリスタルの受容力にダイヤモンドの整える力が加わります。平穏を守りながら、乱れたものを少しずつ納得できる形へ戻す光です。'};
+const flowerData={sp:{root:'まず生活と身体の足場を守ります。休める場所、時間、お金、体調などが乱れると、他のことへ使える心の余白も減りやすいでしょう。',second:'安心できる基盤を整える力が、次の支えとして働きます。',mist:'自分の生活や身体の必要を後回しにしていないかが、霧を薄くする鍵になります。'},sx:{root:'まず「これ」と感じた対象との濃さへ生命力が向きます。一対一の深い結びつき、強い関心、心が動く感覚が重要です。',second:'特別な人や対象へ深く関わる力が、次の支えとして働きます。',mist:'広くではなく深く惹かれる感覚を、自分がどれだけ必要としているかが見えにくいことがあります。'},so:{root:'まず自分がどこにつながり、周囲とどんな関係にいるかを見ます。共同体、役割、共有する価値観が生命力の足場になりやすいでしょう。',second:'人や社会とのつながりを読み、居場所を育てる力が次の支えになります。',mist:'集団の中での自分の位置や、広いつながりへの必要を後回しにしやすいかもしれません。'}};
+function adjacent(t){return t===1?[9,2]:t===9?[8,1]:[t-1,t+1]}
+function centerOf(t){if(centers.heart.includes(t))return'heart';if(centers.head.includes(t))return'head';return'power'}
+function shareCard(main,glow,tri,fl,no){return `<div class="share"><div class="eyebrow">ENNIA 1944 · YOUR SOUL GARDEN</div><p>GARDEN No. ${no}</p><div class="gemicon">${gemEmoji[main]}</div><h2>${gemEmoji[main]} ${names[main]}</h2><p class="glow">${gemEmoji[glow]} ${names[glow]}のカガヤキ</p><p class="quote">「${typeData[main].title}」</p><div class="matrix"><div><small>JEWELRY BOX</small>${tri.map(t=>`<b>${gemEmoji[t]} ${names[t]}</b>`).join('')}</div><div><small>SOUL FLOWERS</small><b>ROOT　${flowers[fl[0]]}</b><b>BLOOM　${flowers[fl[1]]}</b><b>MIST　${flowers[fl[2]]}</b></div></div><p>🐈</p></div><p class="screenhint">↑ この1枚をそのままスクショできます ✦</p>`}
+function resultHtml(main,glow,tri,fl,no){const d=typeData[main], others=tri.filter(t=>t!==main), w=wingText[`${main}-${glow}`];return `${shareCard(main,glow,tri,fl,no)}
+<div class="summary-card"><h3>あなたは「${d.title}」</h3><p>${d.core}</p><div class="quote-panel">同じ${names[main]}でも、${names[glow]}のカガヤキ、${tri.map(t=>names[t]).join('・')}の並び、${flowers[fl[0]]}→${flowers[fl[1]]}→${flowers[fl[2]]}の花の順番によって、あなたの庭の景色は変わります。</div></div>
+<div class="result-divider">✦ FREE READING · あなたの地下庭園 ✦</div><div class="long-result">
+<section class="chapter"><div class="kicker">01 · MAIN JEWEL</div><h3>${gemEmoji[main]} ${names[main]}｜あなたの中心にある光</h3><p class="lead">今回、いちばん強く光を返したのは${names[main]}でした。</p><p>${d.core}</p><p>${d.daily}</p><p>${d.social}</p></section>
+<section class="chapter"><div class="kicker">02 · JEWEL GLOW</div><h3>${gemEmoji[main]} ${names[main]} × ${gemEmoji[glow]} ${names[glow]}｜あなたなりの光り方</h3><p>${w}</p><p>ここは「もう一つのタイプ」というより、中心の宝石が外へ光るときにつきやすい輪郭です。だから同じ${names[main]}でも、反対側のカガヤキを持つ人とは、行動のテンポや人への見え方がかなり違ってきます。</p></section>
+<section class="chapter"><div class="kicker">03 · SOUL FLOWERS</div><h3>🌷 ${flowers[fl[0]]} → ${flowers[fl[1]]} → ${flowers[fl[2]]}｜生命力が向かう順番</h3><p><strong>ROOT · ${flowers[fl[0]]}</strong>。${flowerData[fl[0]].root}</p><p><strong>BLOOM · ${flowers[fl[1]]}</strong>。${flowerData[fl[1]].second}</p><p><strong>MIST · ${flowers[fl[2]]}</strong>。${flowerData[fl[2]].mist} 持っていない花ではありません。少し霧の向こうにあるだけです。</p><p>🐈「向こうにも、ちゃんと花は咲いてますよ」</p></section>
+<section class="chapter"><div class="kicker">04 · JEWELRY BOX</div><h3>💎 ${tri.map(t=>`${gemEmoji[t]} ${names[t]}`).join(' → ')}｜3つのジュエルが動く順番</h3><p>あなたのジュエリーボックスには、3つの異なる役割があります。中心の${names[main]}が最初の判断軸になりやすく、その次に${names[others[0]]}、さらに${names[others[1]]}の力が控えています。</p><p><strong>最初の${gemEmoji[main]} ${names[main]}。</strong> ${typeData[main].core}</p><p><strong>次の${gemEmoji[others[0]]} ${names[others[0]]}。</strong> 最初のやり方だけでは足りない時、${typeData[others[0]].core}</p><p><strong>最後の${gemEmoji[others[1]]} ${names[others[1]]}。</strong> さらに状況を動かす必要がある時、${typeData[others[1]].core}</p><p>この順番が逆なら、同じ3石でも反応の物語は変わります。エニア1944では「何を持っているか」だけでなく、<strong>どの光から使いやすいか</strong>まで庭の景色として扱います。</p></section>
+<section class="chapter"><div class="kicker">05 · DAILY LIFE</div><h3>💗 日常で出やすい、あなたらしい行動</h3><p>${d.daily}</p><p>そこへ${names[glow]}のカガヤキが加わるため、${w}</p><p>さらにROOTが${flowers[fl[0]]}なので、何かを選ぶ時には${flowerData[fl[0]].root} この生命力の向きが、同じ宝石を持つ人との違いを作ります。</p></section>
+<section class="chapter"><div class="kicker">06 · RELATIONSHIPS</div><h3>🫶 人との距離で起きやすいこと</h3><p>${d.social}</p><p>${flowers[fl[0]]}が最初に咲くあなたは、関係の中でもその花が守るものを先に確かめやすいでしょう。そのうえで${flowers[fl[1]]}の方向へ伸びていきます。</p><p>人との関係で迷った時は、「相手にどう見られるか」だけでなく、いま${names[main]}が何を守ろうとしているのかを見ると、自分の反応を理解しやすくなります。</p></section>
+<section class="chapter"><div class="kicker">07 · INNER CONTRADICTION</div><h3>🌗 あなたの中に同居しやすい矛盾</h3><p><strong>${d.conflict}</strong></p><p>さらに${names[others[0]]}は「${typeData[others[0]].conflict}」、${names[others[1]]}は「${typeData[others[1]].conflict}」という揺れを持っています。だから場面によって、自分でも別人のような反応が出ることがあります。</p><p>矛盾を消す必要はありません。3つのセンターが違う問題を担当しているから、複数の気持ちが同時に存在できます。</p></section>
+<section class="chapter"><div class="kicker">08 · SHADE</div><h3>🌘 頑張りすぎたとき、影が濃くなる場所</h3><p>${d.shade}</p><p>それでも解決しない時、次の${names[others[0]]}の影として「${typeData[others[0]].shade}」が混ざり、さらに追い込まれると${names[others[1]]}の「${typeData[others[1]].shade}」が顔を出すことがあります。</p><p>これは固定されたストレス手順ではありません。けれど、自分の中にある3つの対処資源が、余裕のなさによって強く出る順番を考える手がかりになります。</p></section>
+<section class="chapter"><div class="kicker">09 · LIGHT</div><h3>🌕 光が戻りやすい場所</h3><p>${d.light}</p><p>そして${flowers[fl[0]]}が守るものを回復させ、${flowers[fl[1]]}が求める方向にも少し余白を渡すこと。宝石だけで頑張って立て直すのではなく、生命の足元から庭を整えるイメージです。</p></section>
+<section class="chapter"><div class="kicker">10 · YOUR QUESTION</div><h3>🐈 この庭から、あなたへ返したい問い</h3><div class="quote-panel">「私は今、${names[main]}の光で何を守ろうとしている？<br>そして、それを守るために自分まで置き去りにしていない？」</div><p>答えを急ぐ必要はありません。診断はあなたを1944個の箱のどれかへ閉じ込めるためではなく、今まで無意識に使ってきた光へ名前をつけるためのものです。</p></section></div>
+<div class="summary-card"><h3>あなたへのメッセージ</h3><p>${d.title}。その中心に${names[glow]}のカガヤキが重なり、${tri.map(t=>names[t]).join(' → ')}の3石と、${flowers[fl[0]]} → ${flowers[fl[1]]} → ${flowers[fl[2]]}の花があなたの庭を作っています。</p><p>ここまでで「自分ってこういうところあるな」と持ち帰れたなら、無料結果だけで十分です。</p><p>🐈「地下庭園のものは持って帰れませんよ？ そもそもここはあなたの中にあるんだから。お邪魔しました」</p></div>
+<div class="first-kagami-gift"><div class="gift-spark">🔮</div><div><small>FIRST WALK GIFT</small><h3>地下庭園を歩いてくれたあなたへ</h3><p><strong>カガミノニワの1枚引きを、初回だけ無料で。</strong><br>次回からは1回 ¥190です。</p></div><a href="./kagami.html#today">無料の1枚を覗きにいく →</a></div>
+<div class="save-garden"><h3>📖 ワタシノニワ帳に保存</h3><p>この庭に、あとから見つけやすい名前をつけて残せます。</p><input class="garden-name-input" id="gardenNameInput" maxlength="40" placeholder="例：2026年9月の私 / はじめて見つけた庭"><button type="button" id="saveGardenBtn">💎 この名前で保存する</button><p class="save-note">庭はこのブラウザに保存されます。</p></div>
+<div class="result-next result-choice"><p>🐈「ここから、どうします？」</p><div class="result-choice-grid"><button type="button" id="goBeyondResult">✦ もう少し進む</button><a class="result-choice-btn read-niwa" href="./niwa.html">📖 ワタシノニワ帳を読む</a><a class="result-choice-btn" href="./kagami.html">🔮 カガミを覗く</a><a class="result-choice-btn result-choice-sub" href="./index.html">🌙 地上に戻る</a></div></div>
+<div id="beyondResult" class="beyond-result" hidden>
+  <div class="result-divider">✦ もう少し先の庭へ ✦</div>
+  <div class="beyond-intro"><p>無料診断はここで完結しています。ここからは、<strong>恋・仕事・心の奥</strong>のうち、気になる入口だけ少し覗けます。</p><p>冒頭を読んで「もっと読みたい」と思ったものだけ、その先へ進んでください。</p></div>
+  <div class="beyond-grid">
+    <article class="beyond-card"><div class="beyond-icon">💗</div><small>KOI NO NIWA</small><h3>コイノニワ</h3><p>恋をしたとき、あなたの光はどう変わる？</p><button type="button" data-result-preview="love">冒頭を選んで読む</button></article>
+    <article class="beyond-card"><div class="beyond-icon">🌿</div><small>SHIGOTO NO NIWA</small><h3>シゴトノニワ</h3><p>仕事の中で、あなたの光はどう働く？</p><button type="button" data-result-preview="work">冒頭を選んで読む</button></article>
+    <article class="beyond-card"><div class="beyond-icon">💎</div><small>DEEP GARDEN</small><h3>チカテイエンノオク</h3><p>「私はどんな人？」から「なぜ私はこうなる？」へ。</p><button type="button" data-result-preview="deep">冒頭を選んで読む</button></article>
+    <article class="beyond-card map-bundle"><div class="beyond-icon">🗺️</div><small>COMPLETE GARDEN MAP</small><h3>チカテイエンノ地図</h3><p>コイ・シゴト・チカテイエンノオクを1つに。恋・仕事・心の奥までまとめて読む完全版。</p><div class="bundle-bonus">🎁 購入特典：今日のカガミ 3か月パスつき</div><button type="button" data-result-preview="map">冒頭を選んで読む</button></article>
+  </div>
+  <div class="result-route-nav"><p>🐈「この先を歩いたあと、どちらへ？」</p><div class="route-grid"><a href="./kagami.html">🔮 カガミを見る</a><a href="./index.html">🌙 地上に戻る</a></div></div>
+</div>
+<div id="resultPreview" class="result-preview" hidden></div>`}
+function enhanceResult(){const r=document.getElementById('result');if(!r)return;const firstShare=r.querySelector('.share');if(firstShare){const nav=document.createElement('div');nav.className='result-nav';nav.innerHTML='<span>💎 宝石</span><span>✨ カガヤキ</span><span>🌷 花</span><span>🐈 奥へ</span>';firstShare.insertAdjacentElement('afterend',nav)}const icons=['💎','✨','🌷','💎','💗','🫶','🌗','🌘','🌕','🐈'];[...r.querySelectorAll('.chapter')].forEach((sec,i)=>{const h=sec.querySelector('h3');if(!h)return;const kicker=sec.querySelector('.kicker');const d=document.createElement('details');d.className='result-accordion';if(i===0)d.open=true;const sm=document.createElement('summary');sm.innerHTML='<span class="acc-emoji">'+(icons[i]||'✦')+'</span><div><small>'+(kicker?kicker.textContent:'RESULT')+'</small><b>'+h.textContent+'</b></div><i>＋</i>';const body=document.createElement('div');body.className='accordion-body';[...sec.children].forEach(el=>{if(el!==h&&el!==kicker)body.appendChild(el)});d.append(sm,body);sec.replaceWith(d)})}
+const resultPreviewCopy={
+ love:{icon:'💗',name:'コイノニワ',price:'¥700',lead:'恋をすると、あなたはどう変わる？',body:'好きな人ができたとき、あなたはただ「好き」という気持ちだけで動くわけではありません。メインジュエルが大切にしているもの、カガヤキがつくる近づき方、そしてROOTの花が求める安心。その全部が、恋の距離感に混ざります。\n\n相手の何に惹かれやすいのか。どんな愛情表現を自然に選ぶのか。逆に、どんな瞬間に「大切にされていない」と感じやすいのか。コイノニワでは、あなたの庭を恋愛だけに絞って読み直します。'},
+ work:{icon:'🌿',name:'シゴトノニワ',price:'¥700',lead:'あなたの光が、仕事で力になるとき。',body:'仕事では、性格の長所がそのまま強みになるとは限りません。あなたのメインジュエルが何を大切にし、どんな場面でカガヤキが働き、どの花が「ここなら安心して力を出せる」と感じるのか。その組み合わせで、働きやすさはかなり変わります。\n\n評価されやすいこと、気づけば背負ってしまいやすいこと、消耗のサイン。シゴトノニワでは「向いている職業」を決めるのではなく、あなたの力がちゃんと使える環境を探します。'},
+ deep:{icon:'💎',name:'チカテイエンノオク',price:'¥1,960',lead:'なぜ、この宝石があなたの中心で光ったのか。',body:'無料診断では、あなたの庭に何があるのかを見てきました。ここから先で見るのは、その宝石や花が「なぜ同じ庭にあるのか」です。\n\n大切にしたいものと、怖くて避けたいものは、ときどき同じ根から伸びています。人のために頑張れること。正しさを求めること。自由を欲しがること。その一つひとつを性格あるあるで終わらせず、あなたの内側でどうつながっているのかまで降りていきます。'},
+ map:{icon:'🗺️',name:'チカテイエンノ地図',price:'¥5,980',lead:'恋も、仕事も、心の奥も。ひとつの地図として読みたい人へ。',body:'コイノニワ・シゴトノニワ・チカテイエンノオクを、別々の読み物として並べるだけではありません。恋で出る光、仕事で使う力、疲れたときに戻る根。そのつながりまで一枚の地図として読み解きます。\n\n「恋愛ではこうなのに、仕事ではなぜ違う？」という矛盾も、同じ庭の中に置くと理由が見えてきます。購入特典として、今日のカガミ3か月パスもついています。'}
+};
+function bindBeyondResult(){
+ const go=document.getElementById('goBeyondResult'), area=document.getElementById('beyondResult'), preview=document.getElementById('resultPreview');
+ if(!go||!area||!preview)return;
+ go.onclick=()=>{area.hidden=false;go.parentElement.style.display='none';area.scrollIntoView({behavior:'smooth',block:'start'});};
+ area.querySelectorAll('[data-result-preview]').forEach(btn=>btn.onclick=()=>{const k=btn.dataset.resultPreview,p=resultPreviewCopy[k];preview.innerHTML=`<div class="preview-kicker">FREE PREVIEW · 冒頭のみ</div><h3>${p.icon} ${p.name}</h3><p><strong>${p.lead}</strong></p>${p.body.split('\\n\\n').map(x=>`<p>${x}</p>`).join('')}<div class="preview-lock">ここから先は購入後に開きます。<br><span class="price">${p.price}</span>・買い切り${k==='map'?'<br><span class="preview-bonus">🎁 今日のカガミ3か月パスつき</span>':''}</div><a class="buy-link" href="./purchase.html?product=${k}">この庭の購入ページへ</a><div class="result-route-nav"><p>この先を閉じたら、どちらへ？</p><div class="route-grid"><a href="./kagami.html">🔮 カガミを見る</a><a href="./index.html">🌙 地上に戻る</a></div></div>`;preview.hidden=false;preview.scrollIntoView({behavior:'smooth',block:'start'});});
+}
+function finish(){
+ const raw={1:0,2:0,3:0,4:0,5:0,6:0,7:0,8:0,9:0,sp:0,sx:0,so:0}, opportunities={1:0,2:0,3:0,4:0,5:0,6:0,7:0,8:0,9:0,sp:0,sx:0,so:0};
+ cards.forEach(c=>{c.querySelectorAll('input').forEach(x=>opportunities[x.value]++);const x=c.querySelector('input:checked');if(x)raw[x.value]++});
+ const norm=k=>raw[k]/Math.max(1,opportunities[k]); const rank=a=>[...a].sort((a,b)=>norm(b)-norm(a)||raw[b]-raw[a]||Number(a)-Number(b));
+ const centerWinners={heart:+rank(['2','3','4'])[0],head:+rank(['5','6','7'])[0],power:+rank(['8','9','1'])[0]};
+ const all=[centerWinners.heart,centerWinners.head,centerWinners.power]; const main=all.sort((a,b)=>norm(String(b))-norm(String(a))||raw[b]-raw[a]||a-b)[0];
+ const glow=+rank(adjacent(main).map(String))[0]; const otherCenters=Object.keys(centerWinners).filter(c=>c!==centerOf(main));
+ otherCenters.sort((a,b)=>norm(String(centerWinners[b]))-norm(String(centerWinners[a]))||raw[centerWinners[b]]-raw[centerWinners[a]]);
+ const tri=[main,centerWinners[otherCenters[0]],centerWinners[otherCenters[1]]]; const fl=rank(['sp','sx','so']);
+ // Canonical 1..1944 mapping: 9 core × 2 wing × 9 other-center choices × 2 order × 6 instinct orders.
+ const wingIndex=adjacent(main).indexOf(glow); const oc=Object.keys(centers).filter(c=>c!==centerOf(main)); const a=centerWinners[oc[0]],b=centerWinners[oc[1]]; const combo=(centers[oc[0]].indexOf(a)*3)+centers[oc[1]].indexOf(b); const orderIndex=tri[1]===a?0:1; const perms=[['sp','sx','so'],['sp','so','sx'],['sx','sp','so'],['sx','so','sp'],['so','sp','sx'],['so','sx','sp']]; const instinctIndex=perms.findIndex(x=>x.join(',')===fl.join(','));
+ const no=String(((((main-1)*2+wingIndex)*9+combo)*2+orderIndex)*6+instinctIndex+1).padStart(4,'0');
+ const profile={main,glow,heart:centerWinners.heart,head:centerWinners.head,power:centerWinners.power,tri,flowers:fl,number:no};
+ try{localStorage.setItem('enniaResult',JSON.stringify(profile));if(!localStorage.getItem('enniaFirstKagamiGift'))localStorage.setItem('enniaFirstKagamiGift','available')}catch(e){}
+ renderGarden(profile);
+}
+
+function renderGarden(profile){
+ resultProfile=profile;
+ const {main,glow,tri,flowers:fl,number:no}=profile;
+ document.getElementById('quiz').style.display='none';const r=document.getElementById('result');r.innerHTML=resultHtml(main,glow,tri,fl,no);r.classList.add('show');enhanceResult();bindBeyondResult();bindGardenSave();window.scrollTo(0,0)
+}
+
+let resultProfile;
+let saveDraft;
+function ensureSaveModal(){
+ let modal=document.getElementById('saveGardenModal');if(modal)return modal;
+ modal=document.createElement('div');modal.id='saveGardenModal';modal.className='save-modal';modal.hidden=true;
+ modal.innerHTML='<div class="save-modal-card" role="dialog" aria-modal="true" aria-labelledby="saveGardenHeading"><h2 id="saveGardenHeading">📖 ワタシノニワ帳に保存</h2><div id="saveGardenBody"></div><p id="saveGardenStatus" class="save-status" role="status"></p><button type="button" id="saveGardenClose" class="save-modal-close">閉じる</button></div>';
+ document.body.appendChild(modal);
+ modal.querySelector('#saveGardenClose').onclick=()=>{modal.hidden=true;document.getElementById('saveGardenBtn')?.focus()};
+ modal.onclick=e=>{if(e.target===modal)modal.querySelector('#saveGardenClose').click()};
+ modal.onkeydown=e=>{if(e.key==='Escape')modal.querySelector('#saveGardenClose').click()};
+ return modal;
+}
+function openSaveGarden(){
+ const input=document.getElementById('gardenNameInput');
+ const name=input.value.trim();
+ if(!name){input.focus();input.placeholder='名前を入力してください';return}
+ const modal=ensureSaveModal(),body=modal.querySelector('#saveGardenBody'),status=modal.querySelector('#saveGardenStatus');
+ modal.hidden=false;
+ body.replaceChildren();
+ status.textContent='';
+ modal.querySelector('#saveGardenClose').focus();
+ try{
+  if(!saveDraft || saveDraft.garden_name!==name){
+   saveDraft={id:crypto.randomUUID(),garden_name:name,garden_no:resultProfile.number,saved_at:new Date().toISOString(),profile:resultProfile};
+  }
+  window.enniaGardenBook.save(saveDraft);
+  body.innerHTML='<p>💎 このブラウザのワタシノニワ帳に保存しました。</p><a class="pill-link" href="./niwa.html">ワタシノニワ帳を見る →</a>';
+ }catch{
+  status.textContent='保存できませんでした。ブラウザの保存設定を確認してください。';
+ }
+}
+function bindGardenSave(){
+ saveDraft=null;
+ const input=document.getElementById('gardenNameInput');
+ input.setAttribute('aria-label','庭の名前');
+ document.getElementById('saveGardenBtn').onclick=openSaveGarden;
+}
+
+function readSavedGarden(id){
+ const quiz=document.getElementById('quiz'),result=document.getElementById('result');
+ quiz.style.display='none';
+ result.classList.add('show');
+ try{
+  const save=window.enniaGardenBook.list().find(entry=>entry.id===id);
+  renderGarden(save.profile);
+  document.querySelector('.save-garden')?.remove();
+
+ }catch{
+  result.innerHTML='<p>保存した庭を開けませんでした。</p><a href="./niwa.html">ワタシノニワ帳に戻る</a>';
+ }
+}
+const savedId=new URLSearchParams(location.search).get('garden');
+if(savedId)readSavedGarden(savedId);
+else show(0);
+})();
+</script></body></html>
