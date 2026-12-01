@@ -142,32 +142,61 @@
     if(isTrial)extras.push('地下庭園 初回特典 / 次回から ¥190');
     document.getElementById('purchaseExtra').textContent=extras.join(' / ');
     const checkout=document.getElementById('checkoutButton'),notice=document.getElementById('checkoutNotice');
-    if(isTrial){
-      document.querySelector('.page-hero h1').textContent='初回1枚引きのお申し込み';
-      document.querySelector('.page-hero p').textContent='診断を終えた方は、初回の1枚引きを無料でお申し込みいただけます。';
-      checkout.href='https://lin.ee/zbhL5An';
-      checkout.textContent='LINEで初回1枚引きを申し込む';
-      notice.textContent='エニア1944を友だち追加し、トークで「初回1枚引き」と送ってください。結果は同じトークにお返しします。';
-      return;
-    }
     if(isKagami&&!isGift){
+      if(isTrial){
+        document.querySelector('.page-hero h1').textContent='初回1枚引きのお申し込み';
+        document.querySelector('.page-hero p').textContent='診断を終えた方は、初回の1枚引きを無料でお申し込みいただけます。';
+      }
       const request=document.getElementById('lineRequestText');
-      request.value=['カガミノニワを申し込みたいです。',p.name+'（¥'+p.price.toLocaleString('ja-JP')+'）',theme&&'テーマ：'+theme].filter(Boolean).join('\n');
+      const include=document.getElementById('includeGarden');
+      const gardenNote=document.getElementById('lineGardenNote');
+      const lineCopyStatus=document.getElementById('lineCopyStatus');
+      let profile=null;
+      try{
+        const id=qs.get('garden');
+        profile=id ? window.enniaGardenBook.list().find(entry=>entry.id===id)?.profile
+          : JSON.parse(localStorage.getItem('enniaResult')||'null');
+      }catch{}
+      const usable=typeof profile?.number==='string'&&/^\d{4}$/.test(profile.number)
+        && Number(profile.number)>=1&&Number(profile.number)<=1944
+        && Object.hasOwn(gemNames,profile.main)&&Object.hasOwn(gemNames,profile.glow)
+        && Array.isArray(profile.flowers)&&profile.flowers.length===3
+        && profile.flowers.every(flower=>Object.hasOwn(flowerNames,flower));
+      document.getElementById('includeGardenOption').hidden=!usable;
+      gardenNote.textContent=usable
+        ? '添付すると、エニアの診断結果とルノルマンを重ねた読み解きを希望できます。'
+        : '診断結果を添える場合は、無料診断を終えてからお申し込みください。';
+      function formatRequest(){
+        const lines=isTrial ? ['初回1枚引き（無料）をお願いします。']
+          : ['カガミノニワを申し込みたいです。',p.name+'（¥'+p.price.toLocaleString('ja-JP')+'）'];
+        if(theme)lines.push('テーマ：'+theme);
+        if(usable&&include.checked){
+          lines.push('エニア×ルノルマンの読み解きを希望します。',
+            '庭番号：'+profile.number,
+            'メインジュエル：'+gemNames[profile.main]+'／カガヤキ：'+gemNames[profile.glow],
+            'ソウルフラワー：'+profile.flowers.map(flower=>flowerNames[flower]).join('、'));
+        }
+        request.value=lines.join('\n');
+        lineCopyStatus.textContent='';
+      }
+      include.addEventListener('change',formatRequest);
+      formatRequest();
       document.getElementById('lineRequest').hidden=false;
       document.getElementById('copyLineRequest').onclick=async()=>{
-        const status=document.getElementById('lineCopyStatus');
         try{
           await navigator.clipboard.writeText(request.value);
-          status.textContent='申込文をコピーしました。LINEのトークに貼り付けて送信してください。';
+          lineCopyStatus.textContent='申込文をコピーしました。LINEのトークに貼り付けて送信してください。';
         }catch{
           request.focus();
           request.select();
-          status.textContent='選択した申込文をコピーしてください。';
+          lineCopyStatus.textContent='選択した申込文をコピーしてください。';
         }
       };
       checkout.href='https://lin.ee/zbhL5An';
-      checkout.textContent='LINEで申し込む';
-      notice.textContent='申込文をコピーして、エニア1944のLINEトークに送ってください。お支払い方法と鑑定結果は同じトークでご案内します。';
+      checkout.textContent=isTrial?'LINEで初回1枚引きを申し込む':'LINEで申し込む';
+      notice.textContent=isTrial
+        ? '申込文をコピーして、エニア1944のLINEトークに送ってください。鑑定結果は同じトークにお返しします。'
+        : '申込文をコピーして、エニア1944のLINEトークに送ってください。お支払い方法と鑑定結果は同じトークでご案内します。';
       return;
     }
     checkout.textContent='受付準備中';

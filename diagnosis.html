@@ -60,7 +60,7 @@ body{font-size:18px;line-height:1.8;letter-spacing:.015em}
  .stagebar{display:none}.qcard.active{min-height:calc(100dvh - 78px);max-height:calc(100dvh - 78px)}.qcard h2{font-size:19px;margin:2px auto 5px}.choice span{font-size:14.5px;min-height:44px;padding:6px 9px}.nav{margin-top:4px}.nav button{min-height:34px}
 }
 </style>
-<link rel="stylesheet" href="./garden.css"></head><body class="nojs"><header class="top"><a href="./index.html">← 庭へ戻る</a><span class="brand">ENNIA 1944</span></header><main class="wrap"><section id="quiz"><div class="hero"><div class="cat">🐈</div><p>「地下庭園へようこそ。じゃあ、さっそく行きましょうか」</p><h1>地下庭園を歩く</h1><p>正解はありません。最初に少し心が動いた方へ。</p><div class="legend"><div><b>💎 宝石</b>あなたが大切にしているもの</div><div><b>🌷 花</b>あなたを支えてきた生命の向き</div><div><b>✨ カガヤキ</b>あなたなりの光り方</div></div></div><div class="progressbox"><div class="progline"><div class="prog" id="prog"></div></div><div class="stagebar"><span>🌷 花</span><span>💗 ハート</span><span>🌙 ヘッド</span><span>🔥 パワー</span><span>💎 最深部</span></div></div><form id="form"><fieldset class="qcard" data-stage="🌷 花の小径">
+<link rel="stylesheet" href="./garden.css?v=share-1"></head><body class="nojs"><header class="top"><a href="./index.html">← 庭へ戻る</a><span class="brand">ENNIA 1944</span></header><main class="wrap"><section id="quiz"><div class="hero"><div class="cat">🐈</div><p>「地下庭園へようこそ。じゃあ、さっそく行きましょうか」</p><h1>地下庭園を歩く</h1><p>正解はありません。最初に少し心が動いた方へ。</p><div class="legend"><div><b>💎 宝石</b>あなたが大切にしているもの</div><div><b>🌷 花</b>あなたを支えてきた生命の向き</div><div><b>✨ カガヤキ</b>あなたなりの光り方</div></div></div><div class="progressbox"><div class="progline"><div class="prog" id="prog"></div></div><div class="stagebar"><span>🌷 花</span><span>💗 ハート</span><span>🌙 ヘッド</span><span>🔥 パワー</span><span>💎 最深部</span></div></div><form id="form"><fieldset class="qcard" data-stage="🌷 花の小径">
 <div class="scene"><small>🌷 花の小径</small><p>花は、あなたが生き延びるためにずっと使ってきた生命の向きを映します。</p><em>🐈「ここは考え込まなくて大丈夫。最初に“落ち着く”方を選んでください」</em></div>
 <div class="qmeta"><b>1</b><span>/ 30</span></div>
 <h2>庭に入って最初に見つけたい場所は？</h2>
@@ -304,14 +304,80 @@ const wingText={
 const flowerData={sp:{root:'まず生活と身体の足場を守ります。休める場所、時間、お金、体調などが乱れると、他のことへ使える心の余白も減りやすいでしょう。',second:'安心できる基盤を整える力が、次の支えとして働きます。',mist:'自分の生活や身体の必要を後回しにしていないかが、霧を薄くする鍵になります。'},sx:{root:'まず「これ」と感じた対象との濃さへ生命力が向きます。一対一の深い結びつき、強い関心、心が動く感覚が重要です。',second:'特別な人や対象へ深く関わる力が、次の支えとして働きます。',mist:'広くではなく深く惹かれる感覚を、自分がどれだけ必要としているかが見えにくいことがあります。'},so:{root:'まず自分がどこにつながり、周囲とどんな関係にいるかを見ます。共同体、役割、共有する価値観が生命力の足場になりやすいでしょう。',second:'人や社会とのつながりを読み、居場所を育てる力が次の支えになります。',mist:'集団の中での自分の位置や、広いつながりへの必要を後回しにしやすいかもしれません。'}};
 function adjacent(t){return t===1?[9,2]:t===9?[8,1]:[t-1,t+1]}
 function centerOf(t){if(centers.heart.includes(t))return'heart';if(centers.head.includes(t))return'head';return'power'}
-function shareCard(main,glow,tri,fl,no){return `<div class="share"><div class="eyebrow">ENNIA 1944 · YOUR SOUL GARDEN</div><p>GARDEN No. ${no}</p><div class="gemicon">${gemEmoji[main]}</div><h2>${gemEmoji[main]} ${names[main]}</h2><p class="glow">${gemEmoji[glow]} ${names[glow]}のカガヤキ</p><p class="quote">「${typeData[main].title}」</p><div class="matrix"><div><small>JEWELRY BOX</small>${tri.map(t=>`<b>${gemEmoji[t]} ${names[t]}</b>`).join('')}</div><div><small>SOUL FLOWERS</small><b>ROOT　${flowers[fl[0]]}</b><b>BLOOM　${flowers[fl[1]]}</b><b>MIST　${flowers[fl[2]]}</b></div></div><p>🐈</p></div><p class="screenhint">↑ この1枚をそのままスクショできます ✦</p>`}
+const gardenColors={1:'#aeeefa',2:'#ffb9dc',3:'#ffda83',4:'#b5e9dd',5:'#cbb1ff',6:'#9bb9ff',7:'#ffc28d',8:'#ff929f',9:'#d5e9ff'};
+function shareCard(main,glow,tri,fl,no){
+ return `<section class="garden-post" style="--post-accent:${gardenColors[main]}" aria-label="シェア用の診断結果">
+ <div class="garden-post-meta"><span>ENNIA 1944</span><span>GARDEN No. ${no}</span></div>
+ <div class="garden-post-jewel" aria-hidden="true"><i></i><b>✦</b></div>
+ <p class="garden-post-label">私のメインジュエル</p><h2>${names[main]}</h2>
+ <p class="garden-post-quote">${typeData[main].title}</p>
+ <dl class="garden-post-pair"><div><dt>カガヤキ</dt><dd>${names[glow]}</dd></div><div><dt>ルートフラワー</dt><dd>${flowers[fl[0]]}</dd></div></dl>
+ <p class="garden-post-tag">#エニア1944</p></section>
+ <div class="garden-post-actions"><button type="button" class="garden-button" id="shareGardenImage">結果画像をシェア</button><button type="button" class="garden-button outline" id="saveGardenImage">画像を保存</button><p role="status" id="gardenImageStatus"></p></div>`;
+}
+async function gardenImage({main,glow,flowers:fl,number}){
+ const canvas=document.createElement('canvas');
+ canvas.width=1080;canvas.height=1350;
+ const ctx=canvas.getContext('2d');
+ if(!ctx)throw new Error('Canvas unavailable');
+ const accent=gardenColors[main], serif='"Yu Mincho","Hiragino Mincho ProN",serif';
+ const background=ctx.createRadialGradient(540,450,20,540,500,780);
+ background.addColorStop(0,'#3a2a56');background.addColorStop(1,'#100d20');
+ ctx.fillStyle=background;ctx.fillRect(0,0,1080,1350);
+ ctx.strokeStyle=accent;ctx.globalAlpha=.55;ctx.lineWidth=2;ctx.strokeRect(45,45,990,1260);ctx.globalAlpha=1;
+ ctx.strokeStyle='#76658b';ctx.beginPath();ctx.arc(540,415,237,0,Math.PI*2);ctx.stroke();
+ ctx.save();ctx.translate(540,415);ctx.rotate(Math.PI/4);
+ const gem=ctx.createLinearGradient(-120,-120,120,120);
+ gem.addColorStop(0,'#fff8ff');gem.addColorStop(.46,accent);gem.addColorStop(1,'#46325d');
+ ctx.fillStyle=gem;ctx.shadowBlur=56;ctx.shadowColor=accent;ctx.fillRect(-120,-120,240,240);
+ ctx.shadowBlur=0;ctx.strokeStyle='#fff9ff';ctx.strokeRect(-120,-120,240,240);
+ ctx.beginPath();ctx.moveTo(-120,-120);ctx.lineTo(120,120);ctx.moveTo(120,-120);ctx.lineTo(-120,120);ctx.stroke();ctx.restore();
+ function write(value,y,size,color='#fff7ef',max=900){
+  ctx.font=`600 ${size}px ${serif}`;ctx.fillStyle=color;ctx.textAlign='center';ctx.fillText(value,540,y,max);
+ }
+ write('ENNIA 1944',135,35,accent);
+ write('GARDEN No. '+number,197,30);
+ write('私のメインジュエル',715,35,accent);
+ write(names[main],815,78);
+ write(typeData[main].title,912,45);
+ write('カガヤキ　'+names[glow],1052,36);
+ write('ルートフラワー　'+flowers[fl[0]],1118,36);
+ write('#エニア1944',1247,34,accent);
+ return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('Image unavailable')),'image/png'));
+}
+function bindGardenImage(profile){
+ const status=document.getElementById('gardenImageStatus');
+ const share=document.getElementById('shareGardenImage'),save=document.getElementById('saveGardenImage');
+ if(!navigator.share||!navigator.canShare)share.hidden=true;
+ function download(file){
+  const url=URL.createObjectURL(file),link=document.createElement('a');
+  link.href=url;link.download=file.name;link.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+ }
+ const image= gardenImage(profile).catch(()=>null);
+ async function publish(button,withShare){
+  button.disabled=true;status.textContent='画像を用意しています…';
+  try{
+   const file=new File([await image||await gardenImage(profile)],`ennia1944-${profile.number}.png`,{type:'image/png'});
+   const payload={files:[file]};
+   if(withShare&&navigator.canShare(payload)){
+    await navigator.share(payload);status.textContent='';
+   }else{
+    download(file);status.textContent=withShare?'画像を保存しました。SNSに添付できます。':'画像を保存しました。';
+   }
+  }catch(error){
+   status.textContent=error.name==='AbortError'?'':'画像を用意できませんでした。画面をスクリーンショットして共有できます。';
+  }finally{button.disabled=false}
+ }
+ share.onclick=()=>publish(share,true);
+ save.onclick=()=>publish(save,false);
+}
 function resultHtml(main,glow,tri,fl,no){const d=typeData[main], others=tri.filter(t=>t!==main), w=wingText[`${main}-${glow}`];return `${shareCard(main,glow,tri,fl,no)}
 <div class="summary-card"><h3>あなたは「${d.title}」</h3><p>${d.core}</p><div class="quote-panel">同じ${names[main]}でも、${names[glow]}のカガヤキ、${tri.map(t=>names[t]).join('・')}の並び、${flowers[fl[0]]}→${flowers[fl[1]]}→${flowers[fl[2]]}の花の順番によって、あなたの庭の景色は変わります。</div></div>
 <div class="result-divider">✦ FREE READING · あなたの地下庭園 ✦</div><div class="long-result">
-<section class="chapter"><div class="kicker">01 · MAIN JEWEL</div><h3>${gemEmoji[main]} ${names[main]}｜あなたの中心にある光</h3><p class="lead">今回、いちばん強く光を返したのは${names[main]}でした。</p><p>${d.core}</p><p>${d.daily}</p><p>${d.social}</p></section>
-<section class="chapter"><div class="kicker">02 · JEWEL GLOW</div><h3>${gemEmoji[main]} ${names[main]} × ${gemEmoji[glow]} ${names[glow]}｜あなたなりの光り方</h3><p>${w}</p><p>ここは「もう一つのタイプ」というより、中心の宝石が外へ光るときにつきやすい輪郭です。だから同じ${names[main]}でも、反対側のカガヤキを持つ人とは、行動のテンポや人への見え方がかなり違ってきます。</p></section>
+<section class="chapter"><div class="kicker">01 · MAIN JEWEL</div><h3>${names[main]}｜あなたの中心にある光</h3><p class="lead">今回、いちばん強く光を返したのは${names[main]}でした。</p><p>${d.core}</p><p>${d.daily}</p><p>${d.social}</p></section>
+<section class="chapter"><div class="kicker">02 · JEWEL GLOW</div><h3>${names[main]} × ${names[glow]}｜あなたなりの光り方</h3><p>${w}</p><p>ここは「もう一つのタイプ」というより、中心の宝石が外へ光るときにつきやすい輪郭です。だから同じ${names[main]}でも、反対側のカガヤキを持つ人とは、行動のテンポや人への見え方がかなり違ってきます。</p></section>
 <section class="chapter"><div class="kicker">03 · SOUL FLOWERS</div><h3>🌷 ${flowers[fl[0]]} → ${flowers[fl[1]]} → ${flowers[fl[2]]}｜生命力が向かう順番</h3><p><strong>ROOT · ${flowers[fl[0]]}</strong>。${flowerData[fl[0]].root}</p><p><strong>BLOOM · ${flowers[fl[1]]}</strong>。${flowerData[fl[1]].second}</p><p><strong>MIST · ${flowers[fl[2]]}</strong>。${flowerData[fl[2]].mist} 持っていない花ではありません。少し霧の向こうにあるだけです。</p><p>🐈「向こうにも、ちゃんと花は咲いてますよ」</p></section>
-<section class="chapter"><div class="kicker">04 · JEWELRY BOX</div><h3>💎 ${tri.map(t=>`${gemEmoji[t]} ${names[t]}`).join(' → ')}｜3つのジュエルが動く順番</h3><p>あなたのジュエリーボックスには、3つの異なる役割があります。中心の${names[main]}が最初の判断軸になりやすく、その次に${names[others[0]]}、さらに${names[others[1]]}の力が控えています。</p><p><strong>最初の${gemEmoji[main]} ${names[main]}。</strong> ${typeData[main].core}</p><p><strong>次の${gemEmoji[others[0]]} ${names[others[0]]}。</strong> 最初のやり方だけでは足りない時、${typeData[others[0]].core}</p><p><strong>最後の${gemEmoji[others[1]]} ${names[others[1]]}。</strong> さらに状況を動かす必要がある時、${typeData[others[1]].core}</p><p>この順番が逆なら、同じ3石でも反応の物語は変わります。エニア1944では「何を持っているか」だけでなく、<strong>どの光から使いやすいか</strong>まで庭の景色として扱います。</p></section>
+<section class="chapter"><div class="kicker">04 · JEWELRY BOX</div><h3>💎 ${tri.map(t=>names[t]).join(' → ')}｜3つのジュエルが動く順番</h3><p>あなたのジュエリーボックスには、3つの異なる役割があります。中心の${names[main]}が最初の判断軸になりやすく、その次に${names[others[0]]}、さらに${names[others[1]]}の力が控えています。</p><p><strong>最初の${names[main]}。</strong> ${typeData[main].core}</p><p><strong>次の${gemEmoji[others[0]]} ${names[others[0]]}。</strong> 最初のやり方だけでは足りない時、${typeData[others[0]].core}</p><p><strong>最後の${gemEmoji[others[1]]} ${names[others[1]]}。</strong> さらに状況を動かす必要がある時、${typeData[others[1]].core}</p><p>この順番が逆なら、同じ3石でも反応の物語は変わります。エニア1944では「何を持っているか」だけでなく、<strong>どの光から使いやすいか</strong>まで庭の景色として扱います。</p></section>
 <section class="chapter"><div class="kicker">05 · DAILY LIFE</div><h3>💗 日常で出やすい、あなたらしい行動</h3><p>${d.daily}</p><p>そこへ${names[glow]}のカガヤキが加わるため、${w}</p><p>さらにROOTが${flowers[fl[0]]}なので、何かを選ぶ時には${flowerData[fl[0]].root} この生命力の向きが、同じ宝石を持つ人との違いを作ります。</p></section>
 <section class="chapter"><div class="kicker">06 · RELATIONSHIPS</div><h3>🫶 人との距離で起きやすいこと</h3><p>${d.social}</p><p>${flowers[fl[0]]}が最初に咲くあなたは、関係の中でもその花が守るものを先に確かめやすいでしょう。そのうえで${flowers[fl[1]]}の方向へ伸びていきます。</p><p>人との関係で迷った時は、「相手にどう見られるか」だけでなく、いま${names[main]}が何を守ろうとしているのかを見ると、自分の反応を理解しやすくなります。</p></section>
 <section class="chapter"><div class="kicker">07 · INNER CONTRADICTION</div><h3>🌗 あなたの中に同居しやすい矛盾</h3><p><strong>${d.conflict}</strong></p><p>さらに${names[others[0]]}は「${typeData[others[0]].conflict}」、${names[others[1]]}は「${typeData[others[1]].conflict}」という揺れを持っています。だから場面によって、自分でも別人のような反応が出ることがあります。</p><p>矛盾を消す必要はありません。3つのセンターが違う問題を担当しているから、複数の気持ちが同時に存在できます。</p></section>
@@ -321,7 +387,7 @@ function resultHtml(main,glow,tri,fl,no){const d=typeData[main], others=tri.filt
 <div class="summary-card"><h3>あなたへのメッセージ</h3><p>${d.title}。その中心に${names[glow]}のカガヤキが重なり、${tri.map(t=>names[t]).join(' → ')}の3石と、${flowers[fl[0]]} → ${flowers[fl[1]]} → ${flowers[fl[2]]}の花があなたの庭を作っています。</p><p>ここまでで「自分ってこういうところあるな」と持ち帰れたなら、無料結果だけで十分です。</p><p>🐈「地下庭園のものは持って帰れませんよ？ そもそもここはあなたの中にあるんだから。お邪魔しました」</p></div>
 <div class="first-kagami-gift"><div class="gift-spark">🔮</div><div><small>FIRST WALK GIFT</small><h3>地下庭園を歩いてくれたあなたへ</h3><p><strong>カガミノニワの1枚引きを、初回だけ無料で。</strong><br>次回からは1回 ¥190です。</p></div><a href="./kagami.html#today">無料の1枚を覗きにいく →</a></div>
 <div class="save-garden"><h3>📖 ワタシノニワ帳に保存</h3><p>この庭に、あとから見つけやすい名前をつけて残せます。</p><input class="garden-name-input" id="gardenNameInput" maxlength="40" placeholder="例：2026年9月の私 / はじめて見つけた庭"><button type="button" id="saveGardenBtn">💎 この名前で保存する</button><p class="save-note">庭はこのブラウザに保存されます。</p></div>
-<aside class="diagnosis-mirror"><h3>今、気になっていることはありますか？</h3><p>カガミノニワでは、ルノルマンのカードで今の問いを読み解きます。診断を終えた方は、初回の1枚引きを無料で申し込めます。</p><a class="garden-button" href="./purchase.html?product=kagami-1&amp;trial=1">初回無料の1枚引きを見る</a><a class="garden-link" href="./kagami.html#menus">ほかのメニューと料金を見る</a></aside><div class="result-next result-choice"><p>🐈「ここから、どうします？」</p><div class="result-choice-grid"><button type="button" id="goBeyondResult">✦ もう少し進む</button><a class="result-choice-btn read-niwa" href="./niwa.html">📖 ワタシノニワ帳を読む</a><a class="result-choice-btn" href="./kagami.html">🔮 カガミを覗く</a><a class="result-choice-btn result-choice-sub" href="./index.html">🌙 地上に戻る</a></div></div>
+<aside class="diagnosis-mirror"><h3>今、気になっていることはありますか？</h3><p>エニアの診断結果とルノルマンのカードを重ねて、今の問いを読み解きます。初回の1枚引きは無料で申し込めます。</p><a class="garden-button" href="./purchase.html?product=kagami-1&amp;trial=1">初回無料の1枚引きを見る</a><a class="garden-link" href="./kagami.html#menus">ほかのメニューと料金を見る</a></aside><div class="result-next result-choice"><p>🐈「ここから、どうします？」</p><div class="result-choice-grid"><button type="button" id="goBeyondResult">✦ もう少し進む</button><a class="result-choice-btn read-niwa" href="./niwa.html">📖 ワタシノニワ帳を読む</a><a class="result-choice-btn" href="./kagami.html">🔮 カガミを覗く</a><a class="result-choice-btn result-choice-sub" href="./index.html">🌙 地上に戻る</a></div></div>
 <div id="beyondResult" class="beyond-result" hidden>
   <div class="result-divider">✦ もう少し先の庭へ ✦</div>
   <div class="beyond-intro"><p>無料診断はここで完結しています。ここからは、<strong>恋・仕事・心の奥</strong>のうち、気になる入口だけ少し覗けます。</p><p>冒頭を読んで「もっと読みたい」と思ったものだけ、その先へ進んでください。</p></div>
@@ -334,7 +400,7 @@ function resultHtml(main,glow,tri,fl,no){const d=typeData[main], others=tri.filt
   <div class="result-route-nav"><p>🐈「この先を歩いたあと、どちらへ？」</p><div class="route-grid"><a href="./kagami.html">🔮 カガミを見る</a><a href="./index.html">🌙 地上に戻る</a></div></div>
 </div>
 <div id="resultPreview" class="result-preview" hidden></div>`}
-function enhanceResult(){const r=document.getElementById('result');if(!r)return;const firstShare=r.querySelector('.share');if(firstShare){const nav=document.createElement('div');nav.className='result-nav';nav.innerHTML='<span>💎 宝石</span><span>✨ カガヤキ</span><span>🌷 花</span><span>🐈 奥へ</span>';firstShare.insertAdjacentElement('afterend',nav)}const icons=['💎','✨','🌷','💎','💗','🫶','🌗','🌘','🌕','🐈'];[...r.querySelectorAll('.chapter')].forEach((sec,i)=>{const h=sec.querySelector('h3');if(!h)return;const kicker=sec.querySelector('.kicker');const d=document.createElement('details');d.className='result-accordion';if(i===0)d.open=true;const sm=document.createElement('summary');sm.innerHTML='<span class="acc-emoji">'+(icons[i]||'✦')+'</span><div><small>'+(kicker?kicker.textContent:'RESULT')+'</small><b>'+h.textContent+'</b></div><i>＋</i>';const body=document.createElement('div');body.className='accordion-body';[...sec.children].forEach(el=>{if(el!==h&&el!==kicker)body.appendChild(el)});d.append(sm,body);sec.replaceWith(d)})}
+function enhanceResult(){const r=document.getElementById('result');if(!r)return;[...r.querySelectorAll('.chapter')].forEach((sec,i)=>{const h=sec.querySelector('h3');if(!h)return;const kicker=sec.querySelector('.kicker');const d=document.createElement('details');d.className='result-accordion';if(i===0)d.open=true;const sm=document.createElement('summary');sm.innerHTML='<div><small>'+(kicker?kicker.textContent:'RESULT')+'</small><b>'+h.textContent+'</b></div><i>＋</i>';const body=document.createElement('div');body.className='accordion-body';[...sec.children].forEach(el=>{if(el!==h&&el!==kicker)body.appendChild(el)});d.append(sm,body);sec.replaceWith(d)})}
 const resultPreviewCopy={
  love:{icon:'💗',name:'コイノニワ',price:'¥700',lead:'恋をすると、あなたはどう変わる？',body:'好きな人ができたとき、あなたはただ「好き」という気持ちだけで動くわけではありません。メインジュエルが大切にしているもの、カガヤキがつくる近づき方、そしてROOTの花が求める安心。その全部が、恋の距離感に混ざります。\n\n相手の何に惹かれやすいのか。どんな愛情表現を自然に選ぶのか。逆に、どんな瞬間に「大切にされていない」と感じやすいのか。コイノニワでは、あなたの庭を恋愛だけに絞って読み直します。'},
  work:{icon:'🌿',name:'シゴトノニワ',price:'¥700',lead:'あなたの光が、仕事で力になるとき。',body:'仕事では、性格の長所がそのまま強みになるとは限りません。あなたのメインジュエルが何を大切にし、どんな場面でカガヤキが働き、どの花が「ここなら安心して力を出せる」と感じるのか。その組み合わせで、働きやすさはかなり変わります。\n\n評価されやすいこと、気づけば背負ってしまいやすいこと、消耗のサイン。シゴトノニワでは「向いている職業」を決めるのではなく、あなたの力がちゃんと使える環境を探します。'},
@@ -367,7 +433,7 @@ function finish(){
 function renderGarden(profile){
  resultProfile=profile;
  const {main,glow,tri,flowers:fl,number:no}=profile;
- document.getElementById('quiz').style.display='none';const r=document.getElementById('result');r.innerHTML=resultHtml(main,glow,tri,fl,no);r.classList.add('show');enhanceResult();bindBeyondResult();bindGardenSave();window.scrollTo(0,0)
+ document.getElementById('quiz').style.display='none';const r=document.getElementById('result');r.innerHTML=resultHtml(main,glow,tri,fl,no);r.classList.add('show');bindGardenImage(profile);enhanceResult();bindBeyondResult();bindGardenSave();window.scrollTo(0,0)
 }
 
 let resultProfile;
@@ -415,6 +481,10 @@ function readSavedGarden(id){
  try{
   const save=window.enniaGardenBook.list().find(entry=>entry.id===id);
   renderGarden(save.profile);
+  const trialLink=document.querySelector('.diagnosis-mirror .garden-button');
+  const url=new URL(trialLink.href);
+  url.searchParams.set('garden',id);
+  trialLink.href=url.href;
   document.querySelector('.save-garden')?.remove();
 
  }catch{
