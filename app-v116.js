@@ -12,6 +12,8 @@
   const dailyPrice=document.getElementById('dailyPrice'),dailyAction=document.getElementById('dailyAction'),dailyTrialNote=document.getElementById('dailyTrialNote');
   if(firstGiftStatus==='available'){
     if(dailyPrice)dailyPrice.textContent='初回特典 ¥0';
+    const dailyPaidAction=document.getElementById('dailyPaidAction');
+    if(dailyPaidAction)dailyPaidAction.hidden=false;
     if(dailyTrialNote)dailyTrialNote.textContent='地下庭園を歩いてくれた人は初回1枚無料。次回から ¥190。';
     if(dailyAction){dailyAction.textContent='初回特典で1枚お願いする';dailyAction.href='./purchase.html?product=kagami-1&trial=1';}
   }else if(dailyTrialNote){
@@ -25,8 +27,8 @@
     if(!form)return; document.getElementById('spreadCount').value=n; document.getElementById('orderTitle').textContent=`${n}枚・${spreadNames[n]}`;document.getElementById('orderPrice').textContent=`¥${spreadPrices[n].toLocaleString('ja-JP')}`;form.hidden=false;form.scrollIntoView({behavior:'smooth',block:'center'});
   }));
   document.getElementById('kagamiBuy')?.addEventListener('click',e=>{
-    e.preventDefault(); const n=+document.getElementById('spreadCount').value;const theme=document.getElementById('theme')?.value||'総合';const q=(document.getElementById('question')?.value||'').trim();
-    const u=new URL('./purchase.html',location.href);u.searchParams.set('product',`kagami-${n}`);u.searchParams.set('theme',theme);if(q)u.searchParams.set('q',q);location.href=u.href;
+    e.preventDefault(); const n=+document.getElementById('spreadCount').value;const theme=document.getElementById('theme')?.value||'総合';
+    const u=new URL('./purchase.html',location.href);u.searchParams.set('product',`kagami-${n}`);u.searchParams.set('theme',theme);location.href=u.href;
   });
 
   const gemNames={1:'ダイヤモンド',2:'ローズクォーツ',3:'シトリン',4:'オパール',5:'アメジスト',6:'サファイア',7:'トパーズ',8:'ルビー',9:'クリスタル'};
@@ -108,10 +110,6 @@
     'work':{icon:'🌿',name:'シゴトノニワ',price:700,desc:'仕事で光る場所・疲れやすい場所を読む。'},
     'pair':{icon:'🌙',name:'フタリノニワ',price:1100,desc:'二つの庭が隣り合うときの景色を読む。'},
     'map':{icon:'🗺️',name:'チカテイエンノ地図',price:5980,desc:'コイ・シゴト・チカテイエンノオクをひとつの地図として読む完全版。今日のカガミ3か月パスつき。'},
-    'personal-short':{icon:'🐈',name:'ショート個人鑑定',price:1990,desc:'相談1テーマをコンパクトに。'},
-    'personal-deep':{icon:'🐈',name:'じっくり個人鑑定',price:3990,desc:'相談1テーマを複数の角度から。'},
-    'personal-pair':{icon:'💗',name:'ふたりの庭 個人鑑定',price:4990,desc:'恋愛・復縁・夫婦など相手との関係を深く。'},
-    'personal-premium':{icon:'💎',name:'プレミアム個人鑑定',price:7990,desc:'庭×詳しい悩み×ルノルマンの総合鑑定。'}
   };
   Object.entries({...products}).forEach(([key,val])=>{
     products[`gift-${key}`]={icon:'🎁',name:`${val.name}を贈る`,price:val.price,desc:`${val.desc} 受け取った人が自分のアカウントで使えます。`};
@@ -119,19 +117,27 @@
 
   const purchase=document.getElementById('purchaseProduct');
   if(purchase){
-    const qs=new URLSearchParams(location.search),key=qs.get('product')||'kagami-1',p=products[key]||products['kagami-1'];
+    const qs=new URLSearchParams(location.search),key=qs.get('product')||'kagami-1',p=Object.hasOwn(products,key)?products[key]:null;
     const isGift=key.startsWith('gift-'),baseKey=isGift?key.slice(5):key;
     const isKagami=baseKey.startsWith('kagami-')||baseKey.startsWith('pass-');
-    const isPersonal=baseKey.startsWith('personal-');
+
     const isTrial=!isGift&&baseKey==='kagami-1'&&qs.get('trial')==='1'&&firstGiftStatus==='available';
+    if(!p){
+      const message=document.createElement('p');
+      message.textContent='このメニューは現在受け付けていません。';
+      const back=document.createElement('a');
+      back.href='./kagami.html';
+      back.textContent='カガミノニワのメニューを見る';
+      purchase.replaceChildren(message,back);
+      return;
+    }
     document.title=`${p.name}｜エニア1944`;
     document.getElementById('productIcon').textContent=p.icon;
     document.getElementById('productName').textContent=p.name;
     document.getElementById('productDesc').textContent=p.desc;
     document.getElementById('productPrice').textContent=isTrial?'¥0':`¥${p.price.toLocaleString('ja-JP')}`;
-    const extras=[],theme=qs.get('theme'),q=qs.get('q');
+    const extras=[],theme=['恋愛','仕事','人間関係','自分自身','総合'].find(value=>value===qs.get('theme'));
     if(theme)extras.push(`テーマ：${theme}`);
-    if(q)extras.push(`質問：${q}`);
     if(baseKey==='map')extras.push('購入特典：今日のカガミ3か月パス');
     if(isTrial)extras.push('地下庭園 初回特典 / 次回から ¥190');
     document.getElementById('purchaseExtra').textContent=extras.join(' / ');
@@ -145,11 +151,30 @@
       notice.textContent='エニア1944を友だち追加し、トークで「初回1枚引き」と送ってください。結果は同じトークにお返しします。';
       return;
     }
+    if(isKagami&&!isGift){
+      const request=document.getElementById('lineRequestText');
+      request.value=['カガミノニワを申し込みたいです。',p.name+'（¥'+p.price.toLocaleString('ja-JP')+'）',theme&&'テーマ：'+theme].filter(Boolean).join('\n');
+      document.getElementById('lineRequest').hidden=false;
+      document.getElementById('copyLineRequest').onclick=async()=>{
+        const status=document.getElementById('lineCopyStatus');
+        try{
+          await navigator.clipboard.writeText(request.value);
+          status.textContent='申込文をコピーしました。LINEのトークに貼り付けて送信してください。';
+        }catch{
+          request.focus();
+          request.select();
+          status.textContent='選択した申込文をコピーしてください。';
+        }
+      };
+      checkout.href='https://lin.ee/zbhL5An';
+      checkout.textContent='LINEで申し込む';
+      notice.textContent='申込文をコピーし、エニア1944を友だち追加してトークに送ってください。お支払い方法と鑑定結果は、同じトークでご案内します。このページから請求はされません。';
+      return;
+    }
     checkout.textContent='受付準備中';
     if(notice){
       if(isGift)notice.textContent='購入後、受け取り用の案内を発行し、相手が自分のアカウントで受け取る形です。';
-      else if(isPersonal)notice.textContent='お申し込み内容をふぉんが確認し、相談に合った展開を決めて鑑定します。結果は登録メールへお送りします。';
-      else if(isKagami)notice.textContent='初回無料の1枚引きは、無料診断の結果からお申し込みください。有料メニューは受付準備中です。';
+      else if(isKagami)notice.textContent='初回無料の1枚引きは、無料診断の結果からお申し込みください。';
       else if(baseKey==='map')notice.textContent='購入後、コイ・シゴト・チカテイエンノオクの完全版が開きます。特典として今日のカガミ3か月パスが付きます。';
       else notice.textContent='購入後、この庭の続きが開きます。';
     }
