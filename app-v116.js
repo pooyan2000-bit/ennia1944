@@ -123,7 +123,7 @@
     const isGift=key.startsWith('gift-'),baseKey=isGift?key.slice(5):key;
     const isKagami=baseKey.startsWith('kagami-')||baseKey.startsWith('pass-');
     const isPersonal=baseKey.startsWith('personal-');
-    const isTrial=baseKey==='kagami-1'&&qs.get('trial')==='1'&&firstGiftStatus==='available';
+    const isTrial=!isGift&&baseKey==='kagami-1'&&qs.get('trial')==='1'&&firstGiftStatus==='available';
     document.title=`${p.name}｜エニア1944`;
     document.getElementById('productIcon').textContent=p.icon;
     document.getElementById('productName').textContent=p.name;
@@ -136,19 +136,26 @@
     if(isTrial)extras.push('地下庭園 初回特典 / 次回から ¥190');
     document.getElementById('purchaseExtra').textContent=extras.join(' / ');
     const checkout=document.getElementById('checkoutButton'),notice=document.getElementById('checkoutNotice');
-    if(checkout&&isTrial)checkout.textContent='無料特典で申し込む';
+    if(isTrial){
+      document.querySelector('.page-hero h1').textContent='初回1枚引きのお申し込み';
+      document.querySelector('.page-hero p').textContent='診断を終えた方は、初回の1枚引きを無料でお申し込みいただけます。';
+      document.querySelector('footer').textContent='ふぉんの読み解きはLINEのトークに届きます。';
+      checkout.href='https://lin.ee/zbhL5An';
+      checkout.textContent='LINEで初回1枚引きを申し込む';
+      notice.textContent='エニア1944を友だち追加し、トークで「初回1枚引き」と送ってください。結果は同じトークにお返しします。';
+      return;
+    }
+    checkout.textContent='受付準備中';
     if(notice){
       if(isGift)notice.textContent='購入後、受け取り用の案内を発行し、相手が自分のアカウントで受け取る形です。';
       else if(isPersonal)notice.textContent='お申し込み内容をふぉんが確認し、相談に合った展開を決めて鑑定します。結果は登録メールへお送りします。';
-      else if(isKagami)notice.textContent='ご注文後、ふぉんがカードを引いて読み解きます。結果はその場では表示せず、少し時間をおいて登録メールへお送りします。';
+      else if(isKagami)notice.textContent='初回無料の1枚引きは、無料診断の結果からお申し込みください。有料メニューは受付準備中です。';
       else if(baseKey==='map')notice.textContent='購入後、コイ・シゴト・チカテイエンノオクの完全版が開きます。特典として今日のカガミ3か月パスが付きます。';
       else notice.textContent='購入後、この庭の続きが開きます。';
     }
     checkout?.addEventListener('click',e=>{
       e.preventDefault();
-      if(notice)notice.textContent=isTrial
-        ? '初回特典の受付処理は、会員・メール送信機能を接続するとここから進みます。結果はふぉんがカードを引いたあと、登録メールへお届けします。'
-        : '決済機能を接続すると、このボタンから購入へ進みます。';
+      if(notice)notice.textContent='このメニューは受付準備中です。';
     });
   }
 })();
